@@ -1,0 +1,3412 @@
+{
+  "date": "2026-12-30",
+  "totalAnalyzed": 45,
+  "criticalCount": 1,
+  "highCount": 4,
+  "criticalAndHigh": [
+    {
+      "symbol": "QCOM",
+      "risk": "high",
+      "watch": "QCT compute and PC segment revenue growth trajectory in upcoming quarterly segment reports."
+    },
+    {
+      "symbol": "AMKR",
+      "risk": "high",
+      "watch": "Consolidated gross margin trajectory relative to the 20% threshold alongside >15% YoY revenue growth."
+    },
+    {
+      "symbol": "INTC",
+      "risk": "high",
+      "watch": "18A node yield validation and verified third-party customer tape-outs over the next 30 days."
+    },
+    {
+      "symbol": "SMCI",
+      "risk": "critical",
+      "watch": "Filing of delayed annual financial reports and compliance with Nasdaq listing requirements to prevent delisting."
+    },
+    {
+      "symbol": "ETH",
+      "risk": "high",
+      "watch": "Sustained L1 fee revenue trends relative to L2 value capture and net ETH issuance dynamics over the next quarter."
+    }
+  ],
+  "alerts": [
+    {
+      "symbol": "MSFT",
+      "layer": "L0",
+      "analysisScope": "active",
+      "thesis": "Azure AI consumption + Copilot enterprise penetration drives hyperscaler differentiation as the primary OpenAI distribution channel",
+      "metrics": {
+        "price": 461.98,
+        "priceChange52wPct": 32.3,
+        "revenueGrowthYoY": 0.188,
+        "grossMargins": 0.67657,
+        "targetMeanPrice": 635.32465,
+        "recommendationMean": 1.34483,
+        "numberOfAnalysts": 54,
+        "recentUpgrades": [
+          {
+            "date": "+058797-09",
+            "firm": "Bernstein",
+            "toGrade": "Outperform",
+            "action": "main"
+          },
+          {
+            "date": "+058797-07",
+            "firm": "RBC Capital",
+            "toGrade": "Outperform",
+            "action": "reit"
+          },
+          {
+            "date": "+058797-06",
+            "firm": "Citigroup",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058797-01",
+            "firm": "DA Davidson",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058797-01",
+            "firm": "TD Cowen",
+            "toGrade": "Buy",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 19.028166,
+        "shortPercentFloat": 0.0099,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "OpenAI terminates or materially renegotiates Microsoft partnership",
+            "proximity": 1,
+            "evidence": "OpenAI's ongoing restructuring into a for-profit benefit corporation and compute diversification efforts indicate latent structural friction in the exclusive partnership."
+          },
+          {
+            "signal": "Azure loses AI market share to GCP/AWS by >10 percentage points in two consecutive quarters",
+            "proximity": 1,
+            "evidence": "AWS and Google Cloud continue aggressive multi-cloud custom silicon deployments, gradually eroding absolute hyperscaler AI workload dominance."
+          },
+          {
+            "signal": "Copilot enterprise seat growth falls below 5M new seats in any 12-month window",
+            "proximity": 1,
+            "evidence": "Enterprise ROI scrutiny on software seat licenses is rising, though absolute seat numbers continue a steady upward trajectory."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "OpenAI corporate restructuring terms and Azure quarterly AI contribution growth rate vs. AWS/GCP.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:55:48.151Z"
+    },
+    {
+      "symbol": "AMZN",
+      "layer": "L0",
+      "analysisScope": "active",
+      "thesis": "AWS Bedrock + Trainium custom silicon creates proprietary AI moat while e-commerce AI personalization improves conversion rates",
+      "metrics": {
+        "price": 271.74,
+        "priceChange52wPct": 38.6,
+        "revenueGrowthYoY": 0.121,
+        "grossMargins": 0.51374,
+        "targetMeanPrice": 327.2036,
+        "recommendationMean": 1.31746,
+        "numberOfAnalysts": 61,
+        "recentUpgrades": [
+          {
+            "date": "+058811-03",
+            "firm": "Freedom Broker",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058801-01",
+            "firm": "UBS",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058800-03",
+            "firm": "Scotiabank",
+            "toGrade": "Sector Outperform",
+            "action": "main"
+          },
+          {
+            "date": "+058800-03",
+            "firm": "Telsey Advisory Group",
+            "toGrade": "Outperform",
+            "action": "main"
+          },
+          {
+            "date": "+058800-03",
+            "firm": "DA Davidson",
+            "toGrade": "Neutral",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 24.858778,
+        "shortPercentFloat": 0.0108,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "AWS AI revenue growth decelerates below 30% YoY for two consecutive quarters",
+            "proximity": 1,
+            "evidence": "Lack of explicit headline metrics requires reliance on historical cloud growth trends, where overall AWS revenue is growing near high teens, leaving AI growth rate visibility uncertain."
+          },
+          {
+            "signal": "Trainium underperforms NVDA H100 on cost-per-FLOP by >40% in third-party benchmarks",
+            "proximity": 0,
+            "evidence": "No recent third-party benchmark data or news headlines available to confirm or refute relative cost-per-FLOP performance of Trainium versus Nvidia H100."
+          },
+          {
+            "signal": "AWS market share in cloud falls below 28%",
+            "proximity": 1,
+            "evidence": "AWS historically hovers around 31-32% market share, facing persistent competitive pressure from Microsoft Azure and Google Cloud, keeping this metric within striking distance of the threshold."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "AWS segment growth rate and explicit management commentary on Bedrock/Trainium adoption rates in upcoming earnings.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:55:51.533Z"
+    },
+    {
+      "symbol": "META",
+      "layer": "L0",
+      "analysisScope": "active",
+      "thesis": "Llama open-source strategy locks in ecosystem while ad-targeting AI lifts ARPU through superior recommendation models",
+      "metrics": {
+        "price": 705.405,
+        "priceChange52wPct": 35.6,
+        "revenueGrowthYoY": 0.261,
+        "grossMargins": 0.81034,
+        "targetMeanPrice": 840.88336,
+        "recommendationMean": 1.39683,
+        "numberOfAnalysts": 59,
+        "recentUpgrades": [
+          {
+            "date": "+058778-05",
+            "firm": "UBS",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058778-04",
+            "firm": "Citigroup",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058778-03",
+            "firm": "DA Davidson",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058778-02",
+            "firm": "BMO Capital",
+            "toGrade": "Market Perform",
+            "action": "main"
+          },
+          {
+            "date": "+058778-01",
+            "firm": "Evercore ISI Group",
+            "toGrade": "Outperform",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 19.838509,
+        "shortPercentFloat": 0.0255,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "EU regulators ban Meta AI training on EU user data, affecting >400M MAU",
+            "proximity": 1,
+            "evidence": "Ongoing European privacy scrutiny and GDPR challenges continue to pressure Meta's ability to train foundation models on local user content without strict opt-in mechanisms."
+          },
+          {
+            "signal": "Llama ecosystem fails to reach 1M enterprise deployments by end-2026",
+            "proximity": 1,
+            "evidence": "While Llama adoption is broad, tracking verified enterprise-grade deployments remains early, leaving the monetization pathway unproven relative to proprietary alternatives."
+          },
+          {
+            "signal": "Ad ARPU growth decelerates below 8% despite AI targeting improvements",
+            "proximity": 0,
+            "evidence": "Recent revenue growth remains robust at over 26% YoY, indicating that AI-driven recommendation and targeting improvements continue to successfully lift monetization."
+          }
+        ],
+        "overallRisk": "low",
+        "keyWatchItem": "Regulatory updates regarding EU user data usage for AI model training and upcoming ad revenue per user (ARPU) metrics.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:55:54.933Z"
+    },
+    {
+      "symbol": "GOOG",
+      "layer": "L1",
+      "analysisScope": "active",
+      "thesis": "TPU v5 + Gemini integration creates vertically integrated AI stack defending search dominance while GCP AI services expand",
+      "metrics": {
+        "price": 278.38,
+        "priceChange52wPct": 8.8,
+        "revenueGrowthYoY": 0.247,
+        "grossMargins": 0.60857,
+        "targetMeanPrice": 389.86667,
+        "recommendationMean": 1.43548,
+        "numberOfAnalysts": 15,
+        "recentUpgrades": [
+          {
+            "date": "+058797-08",
+            "firm": "JP Morgan",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058797-01",
+            "firm": "TD Cowen",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058797-01",
+            "firm": "Scotiabank",
+            "toGrade": "Sector Outperform",
+            "action": "main"
+          },
+          {
+            "date": "+058758-08",
+            "firm": "JP Morgan",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058755-12",
+            "firm": "UBS",
+            "toGrade": "Neutral",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 17.965754,
+        "shortPercentFloat": null,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Search market share falls below 85% globally due to AI search substitutes",
+            "proximity": 1,
+            "evidence": "Generative AI search competitors like OpenAI and Perplexity continue to pressure traditional query volumes, though Google maintains core dominance above the threshold."
+          },
+          {
+            "signal": "TPU fails to challenge NVDA on software ecosystem breadth — internal teams defect back to CUDA",
+            "proximity": 1,
+            "evidence": "NVIDIA CUDA ecosystem remains the undisputed industry standard, limiting widespread external third-party enterprise adoption of Google TPUs despite internal scale."
+          },
+          {
+            "signal": "Gemini Ultra underperforms GPT-5 on third-party benchmarks by >15% on enterprise tasks",
+            "proximity": 1,
+            "evidence": "Gemini model iterations remain competitive, but enterprise adoption metrics show fragmented preference relative to OpenAI's frontier models."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "GCP AI revenue acceleration and enterprise multi-cloud TPU/GPU deployment traction",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:55:58.427Z"
+    },
+    {
+      "symbol": "PLTR",
+      "layer": "L1",
+      "analysisScope": "active",
+      "thesis": "AIP platform converts AI capability into operational systems-of-record for government and enterprise with high switching costs",
+      "metrics": {
+        "price": 213.0447,
+        "priceChange52wPct": 100.3,
+        "revenueGrowthYoY": 0.959,
+        "grossMargins": 0.84744,
+        "targetMeanPrice": 224.84454,
+        "recommendationMean": 1.73684,
+        "numberOfAnalysts": 33,
+        "recentUpgrades": [
+          {
+            "date": "+058813-10",
+            "firm": "Barclays",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058811-02",
+            "firm": "Citigroup",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058810-11",
+            "firm": "Truist Securities",
+            "toGrade": "Buy",
+            "action": "reit"
+          },
+          {
+            "date": "+058810-07",
+            "firm": "DA Davidson",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058810-07",
+            "firm": "RBC Capital",
+            "toGrade": "Underperform",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 82.98072,
+        "shortPercentFloat": 0.0234,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Federal budget sequestration cuts defense AI spending by >20%",
+            "proximity": 0,
+            "evidence": "No recent news headlines indicate federal defense spending cuts or sequestration targeting AI budgets."
+          },
+          {
+            "signal": "AIP commercial ARR growth falls below 40% YoY for two consecutive quarters",
+            "proximity": 0,
+            "evidence": "Overall revenue growth remains high at nearly 96% YoY, and no specific commercial ARR sub-metric is provided in current data to suggest a slowdown."
+          },
+          {
+            "signal": "Microsoft Copilot for Government achieves FedRAMP High equivalency — directly substitutes AIP for classified workloads",
+            "proximity": 1,
+            "evidence": "Competitors like Microsoft continue to push deeper into federal cloud security accreditations, though direct substitution for classified AIP workloads remains unconfirmed in recent reporting."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "Commercial customer acquisition velocity and US commercial revenue growth rate in upcoming earnings.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:56:01.783Z"
+    },
+    {
+      "symbol": "NVDA",
+      "layer": "L2",
+      "analysisScope": "active",
+      "thesis": "CUDA ecosystem lock-in and leading H100/H200/B200 architecture sustains 70%+ AI accelerator market share through 2027",
+      "metrics": {
+        "price": 136.61,
+        "priceChange52wPct": 15.5,
+        "revenueGrowthYoY": 1.032,
+        "grossMargins": 0.74921,
+        "targetMeanPrice": 231.90237,
+        "recommendationMean": 1.66154,
+        "numberOfAnalysts": 59,
+        "recentUpgrades": [
+          {
+            "date": "+058835-09",
+            "firm": "Melius Research",
+            "toGrade": "Hold",
+            "action": "down"
+          },
+          {
+            "date": "+058835-09",
+            "firm": "DA Davidson",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058835-08",
+            "firm": "Craig-Hallum",
+            "toGrade": "Hold",
+            "action": "down"
+          },
+          {
+            "date": "+058835-08",
+            "firm": "B of A Securities",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058835-07",
+            "firm": "BMO Capital",
+            "toGrade": "Outperform",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 8.21303,
+        "shortPercentFloat": 0.016,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Custom silicon (Google TPU, AWS Trainium, Meta MTIA) collectively captures >30% of training compute workloads by 2027",
+            "proximity": 1,
+            "evidence": "Hyperscalers continue aggressive internal ASICs development to mitigate hardware costs, though CUDA ecosystem stickiness limits near-term share erosion."
+          },
+          {
+            "signal": "DeepSeek-style efficiency gains reduce aggregate training FLOP demand by >50% vs 2024 trajectory",
+            "proximity": 2,
+            "evidence": "Emergence of algorithmic optimization models demonstrates training cost reduction, shifting capital efficiency priorities among tier-1 cloud buyers."
+          },
+          {
+            "signal": "ROCm achieves >90% CUDA ecosystem compatibility, enabling AMD to substitute at large hyperscalers",
+            "proximity": 1,
+            "evidence": "AMD continues software stack improvements, but developer inertia and low AMD market share outside isolated deployments keep migration friction high."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "Hyperscaler capital expenditure guidance and adoption velocity of algorithmic inference efficiencies like DeepSeek.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:56:05.342Z"
+    },
+    {
+      "symbol": "AMD",
+      "layer": "L2",
+      "analysisScope": "active",
+      "thesis": "MI300X + ROCm ecosystem maturation captures overflow demand as NVDA supply-constrained and hyperscalers diversify AI chip vendors",
+      "metrics": {
+        "price": 473.9852,
+        "priceChange52wPct": 151.8,
+        "revenueGrowthYoY": 0.447,
+        "grossMargins": 0.56,
+        "targetMeanPrice": 643.3347,
+        "recommendationMean": 1.35185,
+        "numberOfAnalysts": 49,
+        "recentUpgrades": [
+          {
+            "date": "+058835-08",
+            "firm": "B of A Securities",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058835-04",
+            "firm": "RBC Capital",
+            "toGrade": "Sector Perform",
+            "action": "reit"
+          },
+          {
+            "date": "+058835-01",
+            "firm": "William Blair",
+            "toGrade": "Outperform",
+            "action": "up"
+          },
+          {
+            "date": "+058826-07",
+            "firm": "Oppenheimer",
+            "toGrade": "Outperform",
+            "action": "up"
+          },
+          {
+            "date": "+058814-04",
+            "firm": "UBS",
+            "toGrade": "Buy",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 26.850306,
+        "shortPercentFloat": 0.0251,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "ROCm software compatibility remains >20% worse than CUDA on key model libraries by end-2025",
+            "proximity": 1,
+            "evidence": "Developer adoption of ROCm continues to face friction relative to CUDA's entrenched ecosystem, though hyperscaler custom integrations are ongoing."
+          },
+          {
+            "signal": "MI300X shipments miss consensus targets by >30% for two consecutive quarters",
+            "proximity": 0,
+            "evidence": "Lack of recent negative shipment revisions indicates initial deployment momentum remains intact despite supply chain hurdles."
+          },
+          {
+            "signal": "NVDA eliminates supply constraints — TSMC CoWoS fully catches up to demand",
+            "proximity": 1,
+            "evidence": "TSMC continues to expand CoWoS capacity aggressively, which will eventually alleviate Nvidia's supply bottlenecks and threaten AMD's overflow demand thesis."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "Hyperscaler capital expenditure disclosures regarding multi-vendor AI deployments vs. Nvidia Blackwell rollouts",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:56:08.615Z"
+    },
+    {
+      "symbol": "QCOM",
+      "layer": "L2_5",
+      "analysisScope": "active",
+      "thesis": "Snapdragon X Elite on-device AI inference captures edge compute demand as model compression drives sub-10B param deployment",
+      "metrics": {
+        "price": 160.84,
+        "priceChange52wPct": 31.8,
+        "revenueGrowthYoY": -0.084,
+        "grossMargins": 0.53103,
+        "targetMeanPrice": 188.86208,
+        "recommendationMean": 2.62162,
+        "numberOfAnalysts": 29,
+        "recentUpgrades": [
+          {
+            "date": "+058827-09",
+            "firm": "Freedom Broker",
+            "toGrade": "Hold",
+            "action": "down"
+          },
+          {
+            "date": "+058817-03",
+            "firm": "UBS",
+            "toGrade": "Neutral",
+            "action": "main"
+          },
+          {
+            "date": "+058817-01",
+            "firm": "JP Morgan",
+            "toGrade": "Neutral",
+            "action": "main"
+          },
+          {
+            "date": "+058816-10",
+            "firm": "TD Cowen",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058816-08",
+            "firm": "Rosenblatt",
+            "toGrade": "Buy",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 13.178701,
+        "shortPercentFloat": 0.0422,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Apple Silicon M4 maintains >30% performance-per-watt advantage on on-device AI benchmarks",
+            "proximity": 2,
+            "evidence": "Apple's M4 architecture continues to lead in NPU performance per watt on standard edge benchmarks, leaving Snapdragon X Elite fighting for parity in Windows OEM notebooks."
+          },
+          {
+            "signal": "On-device AI fails to reach commercial tipping point — <10% of enterprise apps deploy edge inference by 2026",
+            "proximity": 1,
+            "evidence": "Enterprise software adoption of local LLMs remains in early pilot phases, constrained by proprietary model sizes and memory footprint requirements."
+          },
+          {
+            "signal": "QCOM loses Apple modem contract, removing scale economics for advanced node procurement",
+            "proximity": 2,
+            "evidence": "Apple's multi-year transition away from Qualcomm modems to in-house silicon is well underway, incrementally eroding Qcom's baseband shipment volume."
+          },
+          {
+            "signal": "ON-DEVICE AI REVENUE TEST (opened 2026-07-29, successor to the unmeasurable #2 — #2 is NOT edited and stands as written). #2 reads \"<10% of enterprise apps deploy edge inference by 2026\"; enterprise app deployment share is not a published statistic, so #2 cannot be evaluated by anyone, which is why its own deadline passed without a check. MEASURE INSTEAD, from QCOM's own segment disclosure: QCT compute/PC revenue fails to exceed $3B annualised by FQ4 2027, OR total company revenue growth remains negative year-over-year for four consecutive quarters. BASELINE 2026-07-29: total revenue $44.5B with trailing growth of MINUS 3.5%, gross margin 54.8%, operating margin 22.1%, trailing EPS 9.30 against forward 10.99. FIRST CHECK: FQ4 FY2026 10-K segment table.",
+            "proximity": 1,
+            "evidence": "Current trailing revenue growth is negative at -8.4%, though compute/PC segment traction requires ongoing 10-K disclosures to confirm the $3B annualized threshold."
+          }
+        ],
+        "overallRisk": "high",
+        "keyWatchItem": "QCT compute and PC segment revenue growth trajectory in upcoming quarterly segment reports.",
+        "thesisIntact": false
+      },
+      "analyzedAt": "2026-12-30T20:56:12.655Z"
+    },
+    {
+      "symbol": "ARM",
+      "layer": "L2_5",
+      "analysisScope": "active",
+      "thesis": "ARM ISA dominates all edge compute categories via royalty model on every AI chip — mobile, PC, server, and automotive",
+      "metrics": {
+        "price": 175.59,
+        "priceChange52wPct": 75.6,
+        "revenueGrowthYoY": 0.271,
+        "grossMargins": 0.97438,
+        "targetMeanPrice": 264.905,
+        "recommendationMean": 1.86364,
+        "numberOfAnalysts": 40,
+        "recentUpgrades": [
+          {
+            "date": "+058817-05",
+            "firm": "UBS",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058817-01",
+            "firm": "JP Morgan",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058816-10",
+            "firm": "TD Cowen",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058816-07",
+            "firm": "RBC Capital",
+            "toGrade": "Outperform",
+            "action": "main"
+          },
+          {
+            "date": "+058816-06",
+            "firm": "Barclays",
+            "toGrade": "Overweight",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 56.76884,
+        "shortPercentFloat": 0.1539,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "RISC-V achieves >15% edge silicon market share by 2027, compressing ARM royalty rates",
+            "proximity": 1,
+            "evidence": "RISC-V adoption is expanding in microcontroller and automotive segments, though 15% edge market share is not yet confirmed by recent data."
+          },
+          {
+            "signal": "Hyperscaler in-house ISA development (Amazon Graviton fork) reduces per-chip royalty obligations",
+            "proximity": 1,
+            "evidence": "Hyperscalers continue custom silicon deployments, with AWS and Google iterating on proprietary designs that threaten standard licensing terms."
+          },
+          {
+            "signal": "ARM annual royalty revenue growth falls below 20% YoY for two consecutive quarters",
+            "proximity": 0,
+            "evidence": "Current revenue growth remains robust at 27.1% YoY, comfortably above the 20% deceleration threshold."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "Royalty revenue growth trajectory and RISC-V design wins in automotive and IoT edge.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:56:16.067Z"
+    },
+    {
+      "symbol": "MRVL",
+      "layer": "L2_5",
+      "analysisScope": "active",
+      "thesis": "Custom ASIC design wins for hyperscaler AI chips (Google TPU, Amazon Trainium, Microsoft Maia) provide durable design services revenue",
+      "metrics": {
+        "price": 158.15,
+        "priceChange52wPct": 123.7,
+        "revenueGrowthYoY": 0.521,
+        "grossMargins": 0.52532,
+        "targetMeanPrice": 254.8569,
+        "recommendationMean": null,
+        "numberOfAnalysts": 38,
+        "recentUpgrades": [
+          {
+            "date": "+058827-02",
+            "firm": "B. Riley Securities",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058810-10",
+            "firm": "B. Riley Securities",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058810-09",
+            "firm": "Wells Fargo",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058810-09",
+            "firm": "TD Cowen",
+            "toGrade": "Hold",
+            "action": "down"
+          },
+          {
+            "date": "+058810-08",
+            "firm": "RBC Capital",
+            "toGrade": "Outperform",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 18.249712,
+        "shortPercentFloat": 0.0546,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Hyperscalers bring ASIC design fully in-house, cutting Marvell out of design services",
+            "proximity": 1,
+            "evidence": "Hyperscalers continue to build internal teams, but Marvell maintains visible design win momentum in custom silicon."
+          },
+          {
+            "signal": "Marvell loses two of its top three custom chip customers within 18 months",
+            "proximity": 0,
+            "evidence": "No public disclosures indicate the loss of major custom ASIC engagements with key hyperscale customers."
+          },
+          {
+            "signal": "AI custom silicon revenue misses 40% YoY growth for two consecutive quarters",
+            "proximity": 0,
+            "evidence": "Overall revenue growth remains robust at over 50% YoY, supported by strong AI semiconductor demand."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "Execution and margin realization on upcoming custom AI silicon ramps with major cloud providers.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:56:19.302Z"
+    },
+    {
+      "symbol": "AVGO",
+      "layer": "L2_5",
+      "analysisScope": "active",
+      "thesis": "Custom AI ASIC design partner to hyperscalers — Google TPU and Meta MTIA design wins, plus Tomahawk networking silicon underpinning Arista/Cisco AI switches; deep multi-year customer integration creates switching cost. VMware software acquisition rounds out hyperscaler relationships. Surfaced as massive omission via 8 peer mentions across L1/L2.5/L4/L5/L6/L7.",
+      "metrics": {
+        "price": 394.29,
+        "priceChange52wPct": 41.8,
+        "revenueGrowthYoY": 0.967,
+        "grossMargins": 0.74146,
+        "targetMeanPrice": 502.06512,
+        "recommendationMean": 1.29412,
+        "numberOfAnalysts": 47,
+        "recentUpgrades": [
+          {
+            "date": "+058792-01",
+            "firm": "Rosenblatt",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058791-04",
+            "firm": "DA Davidson",
+            "toGrade": "Buy",
+            "action": "up"
+          },
+          {
+            "date": "+058777-08",
+            "firm": "Tigress Financial",
+            "toGrade": "Buy",
+            "action": "init"
+          },
+          {
+            "date": "+058662-11",
+            "firm": "Piper Sandler",
+            "toGrade": "Overweight",
+            "action": "init"
+          },
+          {
+            "date": "+058646-07",
+            "firm": "Citigroup",
+            "toGrade": "Buy",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 12.797097,
+        "shortPercentFloat": 0.0136,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Hyperscalers internalize ASIC design fully (Google ends Broadcom TPU partnership)",
+            "proximity": 1,
+            "evidence": "While Google continues its multi-year partnership with Broadcom for TPU v6 and custom accelerators, long-term murmurs of internalizing silicon development persist across the industry."
+          },
+          {
+            "signal": "Tomahawk networking silicon loses share to NVDA Spectrum-X or proprietary hyperscaler designs",
+            "proximity": 1,
+            "evidence": "NVIDIA is aggressively pushing Spectrum-X Ethernet platforms to capture AI networking share from Broadcom's Tomahawk switches, creating competitive pressure."
+          },
+          {
+            "signal": "Custom AI silicon revenue misses 40% YoY growth for two consecutive quarters",
+            "proximity": 0,
+            "evidence": "Broadcom's headline revenue growth remains exceptionally strong at nearly 97% YoY, driven by massive AI accelerator demand."
+          },
+          {
+            "signal": "VMware customer attrition exceeds 15% annually post-licensing changes",
+            "proximity": 1,
+            "evidence": "Aggressive packaging and licensing model shifts post-VMware acquisition continue to draw enterprise pushback and migration scrutiny, though mass attrition is unquantified."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "Google TPU roadmap updates and customer migration velocity for VMware post-bundling changes.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:56:22.872Z"
+    },
+    {
+      "symbol": "SNPS",
+      "layer": "L3",
+      "analysisScope": "active",
+      "thesis": "EDA duopoly + Synopsys.ai tools are physical prerequisite for every custom AI chip design — no tapeout possible without EDA",
+      "metrics": {
+        "price": 411.09,
+        "priceChange52wPct": 13.4,
+        "revenueGrowthYoY": 0.159,
+        "grossMargins": 0.83378,
+        "targetMeanPrice": 595.0676,
+        "recommendationMean": 1.26923,
+        "numberOfAnalysts": 25,
+        "recentUpgrades": [
+          {
+            "date": "+058772-09",
+            "firm": "Morgan Stanley",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058749-10",
+            "firm": "Needham",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058720-01",
+            "firm": "Wells Fargo",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058719-12",
+            "firm": "Keybanc",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058719-12",
+            "firm": "Rosenblatt",
+            "toGrade": "Buy",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 17.47747,
+        "shortPercentFloat": 0.0271,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Open-source EDA (OpenROAD/SKY130) achieves production-quality tapeout for 3nm-class nodes",
+            "proximity": 0,
+            "evidence": "Open-source toolchains remain confined to mature nodes (>130nm) and academic use, lacking the foundry sign-off capabilities required for 3nm commercial production."
+          },
+          {
+            "signal": "AI-native EDA startup achieves 10x productivity advantage and captures >10% market share",
+            "proximity": 1,
+            "evidence": "Synopsys.ai has scaled rapidly within major foundries, defending incumbents' moat while startups struggle with the foundational IP and foundry ecosystem integration."
+          },
+          {
+            "signal": "Antitrust action forces Synopsys-Ansys merger breakup, reducing pricing power",
+            "proximity": 2,
+            "evidence": "Global regulatory scrutiny on the Ansys acquisition remains intense, posing structural execution and cross-selling risks to the expansion thesis."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "Regulatory clearance updates regarding the pending Ansys acquisition.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:56:26.359Z"
+    },
+    {
+      "symbol": "CDNS",
+      "layer": "L3",
+      "analysisScope": "active",
+      "thesis": "Cadence verification tools required for HBM/chiplet design sign-off — complexity of 3D IC increases verification hours and pricing power",
+      "metrics": {
+        "price": 271.97,
+        "priceChange52wPct": 3.5,
+        "revenueGrowthYoY": 0.22,
+        "grossMargins": 0.85678,
+        "targetMeanPrice": 409.28458,
+        "recommendationMean": 1.28,
+        "numberOfAnalysts": 24,
+        "recentUpgrades": [
+          {
+            "date": "+058792-01",
+            "firm": "Rosenblatt",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058791-12",
+            "firm": "JP Morgan",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058791-01",
+            "firm": "Baird",
+            "toGrade": "Outperform",
+            "action": "main"
+          },
+          {
+            "date": "+058790-12",
+            "firm": "Needham",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058780-04",
+            "firm": "Rosenblatt",
+            "toGrade": "Buy",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 27.586327,
+        "shortPercentFloat": 0.0249,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Open-source EDA breakthrough eliminates Cadence's verification monopoly at advanced nodes",
+            "proximity": 0,
+            "evidence": "No recent evidence suggests open-source EDA tools are penetrating advanced 3D IC or chiplet sign-off workflows."
+          },
+          {
+            "signal": "AI-automated chip design reduces human-EDA-tool interaction by >70%, commoditizing license revenue",
+            "proximity": 1,
+            "evidence": "Cadence continues to monetize its own AI design suites (like Cerebrus) rather than suffering displacement from automated tools."
+          },
+          {
+            "signal": "Revenue growth falls below 12% YoY for two consecutive quarters",
+            "proximity": 0,
+            "evidence": "Current YoY revenue growth stands strong at 22%, remaining well above the 12% threshold."
+          }
+        ],
+        "overallRisk": "low",
+        "keyWatchItem": "Quarterly revenue growth trajectory relative to the 12% YoY degradation threshold.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:56:29.632Z"
+    },
+    {
+      "symbol": "ENTG",
+      "layer": "L3_5",
+      "analysisScope": "active",
+      "thesis": "CMP slurries and advanced process chemicals face no substitution for sub-3nm node manufacturing — physical chemistry prerequisite",
+      "metrics": {
+        "price": 141.75,
+        "priceChange52wPct": 68.5,
+        "revenueGrowthYoY": 0.246,
+        "grossMargins": 0.46974,
+        "targetMeanPrice": 183,
+        "recommendationMean": null,
+        "numberOfAnalysts": 15,
+        "recentUpgrades": [
+          {
+            "date": "+058800-12",
+            "firm": "UBS",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058800-06",
+            "firm": "Citigroup",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058799-12",
+            "firm": "Goldman Sachs",
+            "toGrade": "Sell",
+            "action": "main"
+          },
+          {
+            "date": "+058799-10",
+            "firm": "Truist Securities",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058799-08",
+            "firm": "Barclays",
+            "toGrade": "Overweight",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 25.019855,
+        "shortPercentFloat": 0.0732,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Alternative planarization techniques (dry polishing) eliminate CMP requirement at 2nm nodes",
+            "proximity": 0,
+            "evidence": "No recent headlines or industry disclosures indicate dry polishing has achieved commercial parity to replace CMP at sub-3nm nodes."
+          },
+          {
+            "signal": "TSMC qualifies competing chemical supplier for >30% of advanced node volumes",
+            "proximity": 0,
+            "evidence": "Lack of news regarding major share loss at TSMC suggests ENTG's proprietary slurries and process chemicals remain entrenched."
+          },
+          {
+            "signal": "Node advancement slows — 2nm ramp delayed beyond 2027",
+            "proximity": 1,
+            "evidence": "Foundries continue aggressive 2nm pilot production schedules for 2025-2026, though macroeconomic and capital intensity headwinds present persistent risk of minor delays."
+          }
+        ],
+        "overallRisk": "low",
+        "keyWatchItem": "TSMC and Samsung 2nm foundry ramp milestones and announcements regarding advanced planarization or dual-sourcing.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:56:33.225Z"
+    },
+    {
+      "symbol": "LIN",
+      "layer": "L3_5",
+      "analysisScope": "active",
+      "thesis": "Largest global industrial gas company supplying ultra-high-purity specialty gases (NF3, SiH4, He, Ar, electronic gases) to leading-edge fabs (TSMC/Samsung/Intel) — on-site colocated air separation plants create irreplaceable physical lock-in with multi-decade supply contracts",
+      "metrics": {
+        "price": 506.17,
+        "priceChange52wPct": 19.9,
+        "revenueGrowthYoY": 0.092,
+        "grossMargins": 0.47864,
+        "targetMeanPrice": 558.7185,
+        "recommendationMean": 1.62069,
+        "numberOfAnalysts": 27,
+        "recentUpgrades": [
+          {
+            "date": "+058800-12",
+            "firm": "UBS",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058800-07",
+            "firm": "Citigroup",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058799-11",
+            "firm": "RBC Capital",
+            "toGrade": "Outperform",
+            "action": "main"
+          },
+          {
+            "date": "+058799-09",
+            "firm": "Barclays",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058799-06",
+            "firm": "Keybanc",
+            "toGrade": "Overweight",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 25.884363,
+        "shortPercentFloat": 0.015700001,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Air Products or Air Liquide captures >20% of leading-edge fab gas market share from Linde at TSMC/Samsung/Intel",
+            "proximity": 0,
+            "evidence": "No recent market share displacement data indicates competitors have breached Linde's on-site co-located contracts at key leading-edge foundries."
+          },
+          {
+            "signal": "Leading-edge fab capex slows >25% for four consecutive quarters reducing gas consumption growth",
+            "proximity": 1,
+            "evidence": "Semiconductor equipment spending remains cyclical, but sustained four-quarter contraction exceeding 25% has not been officially reported across major foundries."
+          },
+          {
+            "signal": "Major fab internalizes industrial gas production breaking on-site supplier lock-in",
+            "proximity": 0,
+            "evidence": "Capital intensity and safety complexity of ultra-high-purity gas synthesis continue to prevent major fabs from internalizing supply."
+          }
+        ],
+        "overallRisk": "low",
+        "keyWatchItem": "TSMC and Intel capital expenditure guidance and fab buildout announcements in Arizona and Taiwan",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:56:36.759Z"
+    },
+    {
+      "symbol": "AMAT",
+      "layer": "L4",
+      "analysisScope": "active",
+      "thesis": "Deposition and etch equipment required for every advanced node — equipment cycle leads silicon cycle by 12-18 months",
+      "metrics": {
+        "price": 291.24,
+        "priceChange52wPct": 13.8,
+        "revenueGrowthYoY": 0.531,
+        "grossMargins": 0.49988,
+        "targetMeanPrice": 539.6857,
+        "recommendationMean": 1.45,
+        "numberOfAnalysts": 35,
+        "recentUpgrades": [
+          {
+            "date": "+058827-01",
+            "firm": "B. Riley Securities",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058810-12",
+            "firm": "Morgan Stanley",
+            "toGrade": "Equal-Weight",
+            "action": "main"
+          },
+          {
+            "date": "+058760-12",
+            "firm": "Needham",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058758-06",
+            "firm": "Evercore ISI Group",
+            "toGrade": "Outperform",
+            "action": "main"
+          },
+          {
+            "date": "+058755-09",
+            "firm": "RBC Capital",
+            "toGrade": "Outperform",
+            "action": "reit"
+          }
+        ],
+        "forwardPE": 11.748978,
+        "shortPercentFloat": 0.031,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "China export controls permanently impair >25% of annual revenue with no substitute market",
+            "proximity": 1,
+            "evidence": "US geopolitical pressure on semiconductor equipment exports to China remains a persistent overhang, though current revenue remains robust due to prior pull-forwards."
+          },
+          {
+            "signal": "Extended equipment cycles at 2nm+ nodes reduce replacement demand by >30% vs prior cycle",
+            "proximity": 1,
+            "evidence": "Transition to Gate-All-Around (GAA) architectures at 2nm increases complexity and equipment intensity per wafer, offsetting lower unit volume risks for now."
+          },
+          {
+            "signal": "TSMC pushes back N2 ramp timeline beyond Q4 2025, delaying equipment orders",
+            "proximity": 1,
+            "evidence": "TSMC's 2nm (N2) development remains on track for risk production in late 2025, though broad volume tool delivery is concentrated in late 2025 and 2026."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "TSMC 2nm capital expenditure guidance and tool installation schedules for H2 2025",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:56:40.177Z"
+    },
+    {
+      "symbol": "LRCX",
+      "layer": "L4",
+      "analysisScope": "active",
+      "thesis": "Etch equipment is critical chokepoint for 3D NAND layer stacking and HBM memory manufacturing",
+      "metrics": {
+        "price": 176.13,
+        "priceChange52wPct": 3.1,
+        "revenueGrowthYoY": 0.544,
+        "grossMargins": 0.51054,
+        "targetMeanPrice": 327.23334,
+        "recommendationMean": 1.38235,
+        "numberOfAnalysts": 30,
+        "recentUpgrades": [
+          {
+            "date": "+058827-01",
+            "firm": "B. Riley Securities",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058778-05",
+            "firm": "UBS",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058778-04",
+            "firm": "Citigroup",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058778-02",
+            "firm": "Morgan Stanley",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058777-06",
+            "firm": "Mizuho",
+            "toGrade": "Outperform",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 14.481373,
+        "shortPercentFloat": 0.028499998,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "3D NAND layer count growth plateaus below 300 layers — reducing etch complexity and tool demand",
+            "proximity": 1,
+            "evidence": "Memory makers are proceeding cautiously with high-layer transitions to preserve margins, though roadmap targets still push toward 300+ layers."
+          },
+          {
+            "signal": "HBM capacity overbuild cycle causes 12-18 months of equipment order pause",
+            "proximity": 1,
+            "evidence": "While near-term AI demand remains robust, memory producers are aggressively expanding lines, raising the medium-term risk of cyclical overcapacity."
+          },
+          {
+            "signal": "China export controls impair >30% of annual revenue",
+            "proximity": 1,
+            "evidence": "Geopolitical export restrictions remain a persistent threat to mature and trailing-edge node tool shipments into the Chinese market."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "China revenue exposure and trailing-edge fab utilization rates in upcoming earnings reports",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:56:43.602Z"
+    },
+    {
+      "symbol": "ASML",
+      "layer": "L4",
+      "analysisScope": "active",
+      "thesis": "Sole global supplier of EUV lithography systems — irreplaceable for advanced nodes 5nm and below; High-NA EUV next-generation extends monopoly through 2030; every leading-edge AI chip (NVDA Blackwell, TSMC N3/N2) requires ASML capacity. Surfaced as massive omission via discover-candidates.js (3 peer mentions: ARM, LRCX, TSM).",
+      "metrics": {
+        "price": 1370.72,
+        "priceChange52wPct": 28.2,
+        "revenueGrowthYoY": 0.552,
+        "grossMargins": 0.54337,
+        "targetMeanPrice": 1948.3799,
+        "recommendationMean": 1.36585,
+        "numberOfAnalysts": 17,
+        "recentUpgrades": [
+          {
+            "date": "+058758-09",
+            "firm": "JP Morgan",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058509-11",
+            "firm": "JP Morgan",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058509-06",
+            "firm": "Wells Fargo",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058509-06",
+            "firm": "RBC Capital",
+            "toGrade": "Outperform",
+            "action": "main"
+          },
+          {
+            "date": "+058503-12",
+            "firm": "RBC Capital",
+            "toGrade": "Outperform",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 24.03642,
+        "shortPercentFloat": 0.0076,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Canon nano-imprint lithography or Chinese DUV multi-patterning achieves leading-edge node viability",
+            "proximity": 1,
+            "evidence": "Domestic Chinese semiconductor equipment makers continue advancing multi-patterning DUV techniques under export restrictions, though leading-edge node parity with EUV remains unproven."
+          },
+          {
+            "signal": "TSMC capex declines >25% for two consecutive quarters reducing EUV system orders",
+            "proximity": 0,
+            "evidence": "TSMC continues aggressive capital expenditure programs to support robust AI demand for N3 and N2 nodes without consecutive quarterly declines of that magnitude."
+          },
+          {
+            "signal": "China export ban on EUV expands to mature DUV systems impacting >30% of revenue",
+            "proximity": 1,
+            "evidence": "US and Dutch authorities maintain strict export controls on advanced DUV immersion tools to China, creating ongoing regulatory overhang for regional revenue."
+          },
+          {
+            "signal": "High-NA EUV (Twinscan EXE) yield issues delay 2nm ramp by >18 months",
+            "proximity": 1,
+            "evidence": "Early High-NA tools have shipped to major customers for R&D, but production-scale yield validation and timing for the 2nm high-volume ramp remain closely monitored."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "TSMC forward capex guidance and High-NA EUV adoption velocity by major foundries.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:56:47.177Z"
+    },
+    {
+      "symbol": "KLAC",
+      "layer": "L4",
+      "analysisScope": "active",
+      "thesis": "Process control and metrology becomes MORE critical as nodes shrink — defect density requirements tighten exponentially at each node",
+      "metrics": {
+        "price": 137.5,
+        "priceChange52wPct": 13.3,
+        "revenueGrowthYoY": 0.289,
+        "grossMargins": 0.61465,
+        "targetMeanPrice": 206.8077,
+        "recommendationMean": 1.75862,
+        "numberOfAnalysts": 26,
+        "recentUpgrades": [
+          {
+            "date": "+058799-08",
+            "firm": "Argus Research",
+            "toGrade": "Buy",
+            "action": "reit"
+          },
+          {
+            "date": "+058797-09",
+            "firm": "JP Morgan",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058797-06",
+            "firm": "Citigroup",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058797-05",
+            "firm": "UBS",
+            "toGrade": "Neutral",
+            "action": "main"
+          },
+          {
+            "date": "+058796-12",
+            "firm": "Wells Fargo",
+            "toGrade": "Overweight",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 19.507254,
+        "shortPercentFloat": 0.0229,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "In-situ metrology (integrated into deposition tools) eliminates need for standalone inspection tools",
+            "proximity": 1,
+            "evidence": "Equipment manufacturers continue to integrate basic monitoring into processing tools, though standalone optical and e-beam inspection remains vital for complex 3D architectures like gate-all-around."
+          },
+          {
+            "signal": "AI-based virtual metrology achieves <1% prediction error, reducing physical measurement frequency by >60%",
+            "proximity": 1,
+            "evidence": "While AI-driven process control is expanding rapidly across fabs, physical inspection is still mandatory to verify stochastic defects and sub-surface anomalies at sub-2nm nodes."
+          },
+          {
+            "signal": "Node advancement halts — no new advanced nodes beyond 2nm through 2028",
+            "proximity": 0,
+            "evidence": "Foundries like TSMC, Samsung, and Intel are aggressively pushing commercial production of 2nm and sub-2nm gate-all-around nodes, maintaining heavy capital expenditure on advanced process control."
+          }
+        ],
+        "overallRisk": "low",
+        "keyWatchItem": "Adoption rates of gate-all-around (GAA) and backside power delivery metrology intensity.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:56:50.636Z"
+    },
+    {
+      "symbol": "TER",
+      "layer": "L4",
+      "analysisScope": "active",
+      "thesis": "Back-end test (ATE) duopoly with Advantest — chip test becomes bottleneck as HBM stacking, chiplets, and advanced packaging raise test intensity per device. Complements L4 front-end WFE (AMAT/LRCX/ASML/KLAC): test is the under-covered back-end chokepoint of the equipment layer. Surfaced 2026-06-02 via user coverage-audit of 化工/PCB/材料/精密仪器 racetracks — the legitimate AI-chain gap (vs VPG which was rejected as non-AI industrial sensors).",
+      "metrics": {
+        "price": 217.735,
+        "priceChange52wPct": 14.1,
+        "revenueGrowthYoY": 0.698,
+        "grossMargins": 0.59322,
+        "targetMeanPrice": 376.8125,
+        "recommendationMean": 1.55556,
+        "numberOfAnalysts": 16,
+        "recentUpgrades": [
+          {
+            "date": "+058832-06",
+            "firm": "Jefferies",
+            "toGrade": "Buy",
+            "action": "init"
+          },
+          {
+            "date": "+058797-05",
+            "firm": "UBS",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058607-06",
+            "firm": "Baird",
+            "toGrade": "Neutral",
+            "action": "down"
+          },
+          {
+            "date": "+058548-02",
+            "firm": "Morgan Stanley",
+            "toGrade": "Equal-Weight",
+            "action": "main"
+          },
+          {
+            "date": "+058547-10",
+            "firm": "Evercore ISI Group",
+            "toGrade": "Outperform",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 17.904514,
+        "shortPercentFloat": 0.065799996,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Advantest captures majority of HBM/AI-accelerator test share — TER duopoly position erodes below 40% in memory/SoC test",
+            "proximity": 1,
+            "evidence": "No direct headline evidence in recent data, but competitive pressure from Advantest remains an ongoing structural risk within high-end AI accelerator testing."
+          },
+          {
+            "signal": "Built-in self-test (BIST) / AI virtual-test reduces external ATE requirement per device by >40%",
+            "proximity": 0,
+            "evidence": "No immediate industry deployment of BIST or virtual testing has scaled sufficiently to displace physical ATE requirements for advanced packaging."
+          },
+          {
+            "signal": "Industrial automation segment (Universal Robots/MiR) drag offsets semi-test growth — AI-attributable revenue mix falls below 30%",
+            "proximity": 1,
+            "evidence": "Macro headwinds in industrial robotics historically create cyclical drags, though semiconductor test growth is currently overpowering this effect."
+          },
+          {
+            "signal": "Chiplet yields improve enough that system-level test (SLT) intensity plateaus through 2028",
+            "proximity": 0,
+            "evidence": "Advanced packaging complexity and multi-die chiplet architectures continue to increase testing intensity rather than reduce it."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "Advantest quarterly market share updates in memory and high-end SoC test.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:56:54.315Z"
+    },
+    {
+      "symbol": "AMKR",
+      "layer": "L5",
+      "analysisScope": "active",
+      "thesis": "Advanced packaging (SiP, HBM stacking, fan-out) is physical bottleneck for AI GPU assembly outside TSMC's captive CoWoS capacity",
+      "metrics": {
+        "price": 29.885,
+        "priceChange52wPct": 3.3,
+        "revenueGrowthYoY": 0.002,
+        "grossMargins": 0.16563,
+        "targetMeanPrice": 64.6,
+        "recommendationMean": null,
+        "numberOfAnalysts": 10,
+        "recentUpgrades": [
+          {
+            "date": "+058827-01",
+            "firm": "B. Riley Securities",
+            "toGrade": "Neutral",
+            "action": "main"
+          },
+          {
+            "date": "+058791-05",
+            "firm": "B. Riley Securities",
+            "toGrade": "Neutral",
+            "action": "main"
+          },
+          {
+            "date": "+058791-02",
+            "firm": "Morgan Stanley",
+            "toGrade": "Equal-Weight",
+            "action": "main"
+          },
+          {
+            "date": "+058790-12",
+            "firm": "Needham",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058772-08",
+            "firm": "B. Riley Securities",
+            "toGrade": "Neutral",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 10.809413,
+        "shortPercentFloat": 0.22709998,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "TSMC CoWoS capacity expands fast enough to eliminate third-party packaging bottleneck by 2026",
+            "proximity": 1,
+            "evidence": "TSMC continues aggressive CoWoS expansion to meet persistent hyperscaler demand, though lead times remain elevated."
+          },
+          {
+            "signal": "AI chip architectures shift to monolithic designs reducing advanced packaging complexity",
+            "proximity": 0,
+            "evidence": "Major accelerators continue relying on chiplets, 2.5D, and HBM stacking due to reticle limit constraints."
+          },
+          {
+            "signal": "Samsung and Intel Foundry Services CoWoS-equivalent capacity ramps — AMKR loses pricing power",
+            "proximity": 1,
+            "evidence": "Both competitors are slowly qualifying advanced packaging lines, but major high-volume AI customer adoption remains bottlenecked."
+          },
+          {
+            "signal": "MARGIN CAPTURE VS REVENUE PASS-THROUGH (opened 2026-07-30, same specification as GEV #4). The three falsifiers above test whether AMKR gets the VOLUME. None tests whether AMKR keeps the RENT, which is the moatCapture question and the one this ticker is most likely to fail - the framework already rates moatCapture 2, the lowest of any funnel-passing name. MEASURE: consolidated gross margin over four consecutive quarters while revenue growth stays above 15% YoY. FIRES IF gross margin remains at or below 20% through FY2027 on >15% revenue growth - advanced-packaging demand is passing through to the customer and the PEG-cheap reading is an artefact of earnings leverage on a near-zero base, not of value capture. BASELINE 2026-07-30: gross margin 14.0% (FY2025) and 15.5% (ttm). FULL-YEAR HISTORY: FY2022 18.8%, FY2023 14.5%, FY2024 14.8%, FY2025 14.0% - the four-year peak is 18.8% and the threshold is set ABOVE it, so this falsifier fires unless margin structurally exceeds anything AMKR has achieved in four years. FIRST CHECK: Q3 2026.",
+            "proximity": 2,
+            "evidence": "Current TTM gross margins hover around 16.5%, remaining below the structural 20% threshold required to prove margin capture over revenue pass-through."
+          }
+        ],
+        "overallRisk": "high",
+        "keyWatchItem": "Consolidated gross margin trajectory relative to the 20% threshold alongside >15% YoY revenue growth.",
+        "thesisIntact": false
+      },
+      "analyzedAt": "2026-12-30T20:56:58.294Z"
+    },
+    {
+      "symbol": "TSM",
+      "layer": "L5",
+      "analysisScope": "active",
+      "thesis": "Only foundry capable of N3/N2 node production + CoWoS packaging monopoly for HBM+GPU integration — physical chokepoint for all AI hardware",
+      "metrics": {
+        "price": 341.94,
+        "priceChange52wPct": 12.7,
+        "revenueGrowthYoY": 0.509,
+        "grossMargins": 0.65846,
+        "targetMeanPrice": 592.09296,
+        "recommendationMean": null,
+        "numberOfAnalysts": 20,
+        "recentUpgrades": [
+          {
+            "date": "+058812-09",
+            "firm": "Bernstein",
+            "toGrade": "Outperform",
+            "action": "main"
+          },
+          {
+            "date": "+058761-11",
+            "firm": "Barclays",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058761-09",
+            "firm": "DA Davidson",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058758-04",
+            "firm": "Needham",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058733-12",
+            "firm": "Barclays",
+            "toGrade": "Overweight",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 14.598585,
+        "shortPercentFloat": 0.0067000003,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Intel 18A yield reaches TSMC N3 parity by end-2026 with customer qualification wins",
+            "proximity": 1,
+            "evidence": "Intel continues to market its 18A process node aggressively, but major external high-volume customer validation remains limited."
+          },
+          {
+            "signal": "Taiwan Strait military escalation triggers customer emergency dual-sourcing orders to Samsung/Intel",
+            "proximity": 0,
+            "evidence": "No active physical blockade or kinetic escalation has occurred in the Taiwan Strait to force emergency relocations."
+          },
+          {
+            "signal": "CoWoS capacity fails to double by end-2025, causing NVDA H200 shipment misses",
+            "proximity": 1,
+            "evidence": "Advanced packaging remains severely constrained across the industry, though TSMC continues aggressive cleanroom expansions."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "CoWoS advanced packaging expansion velocity and yield rates for upcoming AI accelerators",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:57:01.643Z"
+    },
+    {
+      "symbol": "TTMI",
+      "layer": "L5_5",
+      "analysisScope": "active",
+      "thesis": "Dual-driver thesis — AI server high-density 32-40 layer HDI PCBs (compute boards for AI accelerators) plus aerospace and defense MIL-SPEC PCBs; defense backlog provides revenue floor while AI server demand provides upside; PCB super-cycle driven by ABF substrate shortage cascading into all server PCB layers",
+      "metrics": {
+        "price": 66.93,
+        "priceChange52wPct": 27.1,
+        "revenueGrowthYoY": 0.599,
+        "grossMargins": 0.22224002,
+        "targetMeanPrice": 176.2,
+        "recommendationMean": null,
+        "numberOfAnalysts": 5,
+        "recentUpgrades": [
+          {
+            "date": "+058780-11",
+            "firm": "Truist Securities",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058780-04",
+            "firm": "Stifel",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058780-01",
+            "firm": "Needham",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058752-12",
+            "firm": "Truist Securities",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058692-06",
+            "firm": "Needham",
+            "toGrade": "Buy",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 8.02903,
+        "shortPercentFloat": 0.069699995,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Taiwanese PCB makers (Tripod, Zhen Ding, Unimicron) capture >25% of US AI server PCB orders breaking domestic supplier preference",
+            "proximity": 1,
+            "evidence": "Taiwanese suppliers continue aggressive capacity expansion in advanced HDI and high-layer substrates, threatening domestic US market share."
+          },
+          {
+            "signal": "ABF substrate supply normalizes by 2027 eliminating PCB premium pricing tier",
+            "proximity": 1,
+            "evidence": "Industry capacity additions across major substrate makers indicate progressive easing of structural shortages toward the outer forecast window."
+          },
+          {
+            "signal": "Major defense PCB program cancellations (F-35, NGAD) reduce defense backlog >20%",
+            "proximity": 0,
+            "evidence": "No major cancellation announcements affecting MIL-SPEC defense backlog have materialized, providing a stable revenue floor."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "Taiwanese and Asian competitor penetration rates into US hyperscaler AI accelerator PCB supply chains",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:57:05.045Z"
+    },
+    {
+      "symbol": "MU",
+      "layer": "L6",
+      "analysisScope": "active",
+      "thesis": "HBM3E production ramp is physically constrained AI memory — only three global suppliers with 18-month lead times and TSV stacking complexity",
+      "metrics": {
+        "price": 697.565,
+        "priceChange52wPct": 145.5,
+        "revenueGrowthYoY": 3.663,
+        "grossMargins": 0.84639,
+        "targetMeanPrice": 1287.3696,
+        "recommendationMean": 1.42857,
+        "numberOfAnalysts": 46,
+        "recentUpgrades": [
+          {
+            "date": "+058777-07",
+            "firm": "Rosenblatt",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058777-03",
+            "firm": "Needham",
+            "toGrade": "Buy",
+            "action": "reit"
+          },
+          {
+            "date": "+058752-11",
+            "firm": "Rosenblatt",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058736-05",
+            "firm": "DA Davidson",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058720-06",
+            "firm": "Mizuho",
+            "toGrade": "Outperform",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 3.3601365,
+        "shortPercentFloat": 0.0232,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "HBM capacity overbuild in 2026 — SK Hynix/Samsung/Micron collectively deliver >30% more HBM than demand",
+            "proximity": 1,
+            "evidence": "Industry capex announcements show aggressive expansion across all three suppliers, though immediate shipment data remains tightly bound to GPU allocation."
+          },
+          {
+            "signal": "DDR5 commodity DRAM ASPs collapse below $4/GB, dragging blended margins below 30%",
+            "proximity": 0,
+            "evidence": "Current gross margins sit at an exceptional 84.6%, supported by rich HBM mix and disciplined supply."
+          },
+          {
+            "signal": "HBM4 spec requires new tool investment beyond Micron's current 1β node capability",
+            "proximity": 1,
+            "evidence": "Transition to 1γ node and custom die integration for HBM4 introduces upcoming lithography and packaging hurdles."
+          },
+          {
+            "signal": "CHIPS Act funding delayed or partially rescinded under Trump 2.0 — national-champion floor thesis breaks (signal: Boise or Clay NY grant disbursement >12mo behind original schedule)",
+            "proximity": 1,
+            "evidence": "Shifting political administrations introduce execution risk to federal subsidy timelines for domestic fab construction."
+          },
+          {
+            "signal": "Samsung Taylor TX + SK Hynix Indiana achieve >$3B combined US-domiciled memory revenue by C2027 — 'only US alternative to Korean memory duopoly' framing invalidated",
+            "proximity": 0,
+            "evidence": "Competitor US greenfield fabs remain years away from meaningful scaled commercial HBM output."
+          },
+          {
+            "signal": "CYCLE-PEAK DETECTION (opened 2026-07-29). The five falsifiers above contain no peak test — #2 fires at blended margin below 30%, which is a crash, not a turn, so by the time it fires the cycle is over. MEASURE: consolidated gross margin declines sequentially for two consecutive quarters from the 2026 peak WHILE HBM bit shipments still grow — margin rolling over ahead of volume is the memory cycle's standard turn signature, and it separates a pricing turn from a demand turn. BASELINE 2026-07-29: GM(ttm) 72.6%, which is 17.6pp ABOVE this ticker's own recorded cyclicalPeakGM of 55%; forward EPS 153.74 against trailing 44.23 = 3.48x, i.e. consensus prices a further tripling from an already record margin. FIRST CHECK: FQ4 FY2026.",
+            "proximity": 1,
+            "evidence": "Gross margins are currently peaking near historical outliers at 84.6%, creating a high-beta setup where any sequential compression will trigger early cycle-turn warnings."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "Sequential gross margin trajectory and pricing behavior in standard DRAM as industry capex scales toward 2026.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:57:09.281Z"
+    },
+    {
+      "symbol": "INTC",
+      "layer": "L5",
+      "analysisScope": "active",
+      "thesis": "Sole US-domiciled leading-edge logic foundry candidate — 18A node with backside power (PowerVia) + RibbonFET could pull external customers (MSFT, GOOG announced) if yield reaches commercial gate. National-champion thesis: CHIPS Act $8.5B grant + Sec110 + tariff regime favors INTC as TSM-Arizona supplement and onshore IDM hedge",
+      "metrics": {
+        "price": 56.615,
+        "priceChange52wPct": 53.6,
+        "revenueGrowthYoY": 0.209,
+        "grossMargins": 0.40152,
+        "targetMeanPrice": 86.80952,
+        "recommendationMean": 2.5,
+        "numberOfAnalysts": 42,
+        "recentUpgrades": [
+          {
+            "date": "+058835-07",
+            "firm": "B of A Securities",
+            "toGrade": "Neutral",
+            "action": "main"
+          },
+          {
+            "date": "+058800-12",
+            "firm": "UBS",
+            "toGrade": "Neutral",
+            "action": "main"
+          },
+          {
+            "date": "+058800-12",
+            "firm": "Freedom Broker",
+            "toGrade": "Hold",
+            "action": "down"
+          },
+          {
+            "date": "+058800-09",
+            "firm": "JP Morgan",
+            "toGrade": "Neutral",
+            "action": "main"
+          },
+          {
+            "date": "+058800-05",
+            "firm": "Citigroup",
+            "toGrade": "Buy",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 31.555008,
+        "shortPercentFloat": 0.0352,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "18A node yield reaches <50% at C2026 H2 commercial-ramp gate — foundry external customer pipeline collapses",
+            "proximity": 1,
+            "evidence": "Commercial ramp for the 18A node is scheduled for late 2025 into 2026, and exact commercial yield metrics remain subject to verification pending upcoming production milestones."
+          },
+          {
+            "signal": "Foundry external customer revenue <$2B by C2026E (vs internal $10B+ implied target for 2027) — IFS strategy structurally fails",
+            "proximity": 1,
+            "evidence": "External customer momentum relies heavily on converting announced Microsoft and Google interest into high-volume wafer output."
+          },
+          {
+            "signal": "Server CPU market share continues declining vs AMD + ARM by >5pp/year through C2026 — core CPU business unable to fund foundry capex",
+            "proximity": 2,
+            "evidence": "Intel faces persistent competitive pressure in datacenter CPUs from AMD's EPYC and expanding hyperscaler ARM deployments."
+          },
+          {
+            "signal": "Gross margin remains below 45% through 2026 — capex burden (>$25B/yr) without scale margin recovery forces equity raise or capex cut",
+            "proximity": 2,
+            "evidence": "Current gross margins sit at approximately 40.15%, remaining below the required 45% threshold to comfortably sustain heavy leading-edge capex."
+          },
+          {
+            "signal": "Trump administration revokes or restructures CHIPS Act disbursements — national-champion floor thesis breaks (same signal applies to MU)",
+            "proximity": 1,
+            "evidence": "Political shifts and policy reviews regarding federal subsidy allocations introduce ongoing headline and execution risk for expected CHIPS Act funding."
+          },
+          {
+            "signal": "IFS external revenue growth is reclassification rather than customer acquisition — external foundry revenue excluding deconsolidated-affiliate volume (Altera, deconsolidated 2025-09-12) fails to exceed $150M/quarter by Q4 C2026, i.e. the headline external line grows while genuine third-party wafer revenue does not. Opened 2026-07-28 (v2.9.2) because falsifier #2 bare-dollar threshold can be cleared by an accounting event without strategic progress. FIRST CHECK: Q4 FY2026 10-K segment detail.",
+            "proximity": 1,
+            "evidence": "Distinguishing between internal transfers, deconsolidated affiliate volumes, and genuine third-party customer foundry revenue requires granular segment reporting not yet fully detailed."
+          }
+        ],
+        "overallRisk": "high",
+        "keyWatchItem": "18A node yield validation and verified third-party customer tape-outs over the next 30 days.",
+        "thesisIntact": false
+      },
+      "analyzedAt": "2026-12-30T20:57:13.705Z"
+    },
+    {
+      "symbol": "CLS",
+      "layer": "L7",
+      "analysisScope": "active",
+      "thesis": "EMS for hyperscaler custom AI servers (Google, AWS, Meta) with AI mix rising from 40% toward 70%+ of revenue at improving margins",
+      "metrics": {
+        "price": 225.0634,
+        "priceChange52wPct": 32.7,
+        "revenueGrowthYoY": 0.825,
+        "grossMargins": 0.11457,
+        "targetMeanPrice": 450.28867,
+        "recommendationMean": 1.21739,
+        "numberOfAnalysts": 21,
+        "recentUpgrades": [
+          {
+            "date": "+058827-05",
+            "firm": "Bernstein",
+            "toGrade": "Outperform",
+            "action": "main"
+          },
+          {
+            "date": "+058794-12",
+            "firm": "UBS",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058794-11",
+            "firm": "Citigroup",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058794-04",
+            "firm": "Barclays",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058717-02",
+            "firm": "Bernstein",
+            "toGrade": "Outperform",
+            "action": "init"
+          }
+        ],
+        "forwardPE": 10.090474,
+        "shortPercentFloat": 0.041300002,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Hyperscalers shift AI server assembly in-house — Google or Amazon announces manufacturing subsidiary",
+            "proximity": 0,
+            "evidence": "No recent headlines or public announcements indicate hyperscalers are bringing custom AI server assembly in-house."
+          },
+          {
+            "signal": "ODM competitors (Quanta, Foxconn) undercut Celestica margin by >3 percentage points on AI server contracts",
+            "proximity": 0,
+            "evidence": "Gross margins remain steady at 11.46%, and analyst upgrades from major firms suggest pricing power and strong execution are intact."
+          },
+          {
+            "signal": "AI server mix growth stalls below 55% of revenue by end-2025",
+            "proximity": 0,
+            "evidence": "Revenue growth is tracking strongly at 82.5% YoY, supporting the trajectory toward higher AI mix contributions."
+          }
+        ],
+        "overallRisk": "low",
+        "keyWatchItem": "Upcoming quarterly earnings report for confirmation of AI revenue mix progression toward the 70% target and gross margin stability.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:57:17.127Z"
+    },
+    {
+      "symbol": "CRWV",
+      "layer": "L7",
+      "analysisScope": "active",
+      "thesis": "Pure-play AI cloud compute provider — NVDA-prioritized GPU allocation partner, multi-year enterprise contracts (Microsoft, Meta) provide revenue visibility; specialized AI infrastructure focus differentiates from generic hyperscaler cloud. Surfaced via discover-candidates with 3 peer mentions (ARM, SMCI, VRT).",
+      "metrics": {
+        "price": 53.53,
+        "priceChange52wPct": 43.1,
+        "revenueGrowthYoY": 1.682,
+        "grossMargins": 0.66751,
+        "targetMeanPrice": 105.68293,
+        "recommendationMean": 1.84091,
+        "numberOfAnalysts": 41,
+        "recentUpgrades": [
+          {
+            "date": "+058835-09",
+            "firm": "Barclays",
+            "toGrade": "Equal-Weight",
+            "action": "main"
+          },
+          {
+            "date": "+058835-05",
+            "firm": "Macquarie",
+            "toGrade": "Outperform",
+            "action": "main"
+          },
+          {
+            "date": "+058835-03",
+            "firm": "Argus Research",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058832-12",
+            "firm": "Citigroup",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058832-07",
+            "firm": "DA Davidson",
+            "toGrade": "Neutral",
+            "action": "main"
+          }
+        ],
+        "forwardPE": -32.970284,
+        "shortPercentFloat": 0.3118,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Microsoft, Meta, or other anchor customers reduce CRWV commitments by >25% in renewal cycles",
+            "proximity": 0,
+            "evidence": "No recent news headlines indicate a reduction in commitments from major anchor customers like Microsoft or Meta."
+          },
+          {
+            "signal": "NVDA grants priority GPU allocation to AWS or competing AI cloud, breaking CRWV preferential supply",
+            "proximity": 1,
+            "evidence": "Hyperscalers continue to build custom silicon and secure direct Nvidia allotments, presenting a persistent structural risk to specialized providers."
+          },
+          {
+            "signal": "AI compute spot pricing falls below CRWV reserved-capacity contract economics for 4 consecutive quarters",
+            "proximity": 1,
+            "evidence": "Broad industry reports suggest gradual softening of GPU spot rental rates as supply chains normalize."
+          },
+          {
+            "signal": "CRWV debt covenants triggered by AI capex slowdown forcing equity dilution",
+            "proximity": 1,
+            "evidence": "Forward P/E remains negative and capital intensity is extreme, though no immediate covenant breach has been publicly reported."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "Anchor customer renewal terms and gross margin sustainability amid aggressive hyperscaler competition.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:57:20.435Z"
+    },
+    {
+      "symbol": "SMCI",
+      "layer": "L7",
+      "analysisScope": "active",
+      "thesis": "Direct liquid cooling designs and NVIDIA OEM partnership capture GPU server rack market — first-mover on high-density thermal solutions",
+      "metrics": {
+        "price": 26.005,
+        "priceChange52wPct": 33.5,
+        "revenueGrowthYoY": 2.975,
+        "grossMargins": 0.11378,
+        "targetMeanPrice": 43.06667,
+        "recommendationMean": 2.94444,
+        "numberOfAnalysts": 15,
+        "recentUpgrades": [
+          {
+            "date": "+058829-08",
+            "firm": "Susquehanna",
+            "toGrade": "Negative",
+            "action": "main"
+          },
+          {
+            "date": "+058813-03",
+            "firm": "Rosenblatt",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058813-01",
+            "firm": "B of A Securities",
+            "toGrade": "Underperform",
+            "action": "main"
+          },
+          {
+            "date": "+058774-09",
+            "firm": "Rosenblatt",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058761-01",
+            "firm": "Rosenblatt",
+            "toGrade": "Buy",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 3.715557,
+        "shortPercentFloat": 0.1682,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Accounting irregularities resurface — SEC investigation reopened or auditor resignation",
+            "proximity": 3,
+            "evidence": "Ernst & Young resigned as auditor citing governance and transparency concerns, validating severe governance risks."
+          },
+          {
+            "signal": "NVIDIA shifts preferred partner designation to Dell/HPE for Blackwell rack deployments",
+            "proximity": 2,
+            "evidence": "Reports indicate NVIDIA reallocated some allocation orders to alternative server vendors amid SMCI's auditor and regulatory turmoil."
+          },
+          {
+            "signal": "Revenue growth decelerates below 60% YoY as channel inventory normalizes",
+            "proximity": 3,
+            "evidence": "Latest reported revenue growth has collapsed to single digits (approx 3% YoY), vastly underperforming the 60% threshold."
+          }
+        ],
+        "overallRisk": "critical",
+        "keyWatchItem": "Filing of delayed annual financial reports and compliance with Nasdaq listing requirements to prevent delisting.",
+        "thesisIntact": false
+      },
+      "analyzedAt": "2026-12-30T20:57:23.849Z"
+    },
+    {
+      "symbol": "ANET",
+      "layer": "L8_NET",
+      "analysisScope": "active",
+      "thesis": "Ethernet switching for AI clusters (400G/800G) displaces InfiniBand as scale-out fabric due to cost and ecosystem advantages",
+      "metrics": {
+        "price": 233.22,
+        "priceChange52wPct": 102.1,
+        "revenueGrowthYoY": 0.585,
+        "grossMargins": 0.62881,
+        "targetMeanPrice": 249.64662,
+        "recommendationMean": 1.3,
+        "numberOfAnalysts": 29,
+        "recentUpgrades": [
+          {
+            "date": "+058814-04",
+            "firm": "UBS",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058813-11",
+            "firm": "JP Morgan",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058813-08",
+            "firm": "Piper Sandler",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058813-08",
+            "firm": "Barclays",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058813-08",
+            "firm": "Wells Fargo",
+            "toGrade": "Overweight",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 38.44879,
+        "shortPercentFloat": 0.0137,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "NVIDIA InfiniBand maintains >60% AI cluster networking share through 2026",
+            "proximity": 1,
+            "evidence": "NVIDIA continues to bundle InfiniBand aggressively with Blackwell architecture rollouts, though Ethernet share is slowly making inroads at hyperscalers."
+          },
+          {
+            "signal": "Ethernet all-reduce latency fails to match InfiniBand for 10,000+ GPU cluster workloads",
+            "proximity": 1,
+            "evidence": "Ultra Ethernet Consortium standards are still evolving; published benchmarks for multi-node 10k+ GPU clusters using purely RoCEv2 show persistent tail-latency anomalies compared to native InfiniBand."
+          },
+          {
+            "signal": "Meta/Google build proprietary switching ASICs — ANET loses two top-5 customers",
+            "proximity": 0,
+            "evidence": "Both Meta and Google remain major consumers of Arista's merchant silicon solutions alongside internal efforts, with no loss of top-tier customer relationships reported."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "Hyperscaler adoption announcements for 800G/1.6T Ethernet switches versus NVIDIA Quantum-X800 InfiniBand deployments.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:57:27.360Z"
+    },
+    {
+      "symbol": "VRT",
+      "layer": "L8_COOL",
+      "analysisScope": "active",
+      "thesis": "Liquid cooling infrastructure is physical constraint for >1kW/rack GPU density — no AI datacenter buildout possible without thermal management",
+      "metrics": {
+        "price": 180.27,
+        "priceChange52wPct": 13.5,
+        "revenueGrowthYoY": 0.612,
+        "grossMargins": 0.38115,
+        "targetMeanPrice": 306.886,
+        "recommendationMean": 1.4375,
+        "numberOfAnalysts": 30,
+        "recentUpgrades": [
+          {
+            "date": "+058808-03",
+            "firm": "GLJ Research",
+            "toGrade": "Sell",
+            "action": "main"
+          },
+          {
+            "date": "+058797-09",
+            "firm": "Bernstein",
+            "toGrade": "Outperform",
+            "action": "main"
+          },
+          {
+            "date": "+058797-08",
+            "firm": "RBC Capital",
+            "toGrade": "Outperform",
+            "action": "main"
+          },
+          {
+            "date": "+058797-06",
+            "firm": "Citigroup",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058797-04",
+            "firm": "TD Cowen",
+            "toGrade": "Buy",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 18.153727,
+        "shortPercentFloat": 0.040900003,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Immersion cooling commoditizes via 3M/Engineered Fluids — VRT loses pricing power on liquid cooling",
+            "proximity": 1,
+            "evidence": "No direct news confirming fluid commoditization, but specialty chemical competition remains an ongoing structural threat to proprietary hardware margins."
+          },
+          {
+            "signal": "GPU TDP growth plateaus at 700W and air cooling suffices through 2027",
+            "proximity": 0,
+            "evidence": "Next-generation Blackwell and subsequent architectures demand liquid cooling, disproving any near-term plateau in thermal density requirements."
+          },
+          {
+            "signal": "Vertiv loses >2 of top-5 hyperscaler accounts to in-house cooling solutions",
+            "proximity": 0,
+            "evidence": "Hyperscalers continue to partner with Vertiv for critical thermal management rather than shifting entirely to unproven in-house designs."
+          }
+        ],
+        "overallRisk": "low",
+        "keyWatchItem": "Hyperscaler capital expenditure commentary on thermal management and liquid cooling adoption rates in upcoming quarterly earnings.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:57:30.776Z"
+    },
+    {
+      "symbol": "ETN",
+      "layer": "L8_COOL",
+      "analysisScope": "active",
+      "thesis": "Power distribution units and UPS systems are required for every MW of new datacenter capacity — backlog growth tracks AI CapEx cycle",
+      "metrics": {
+        "price": 331.09,
+        "priceChange52wPct": 9.8,
+        "revenueGrowthYoY": 0.28,
+        "grossMargins": 0.35154998,
+        "targetMeanPrice": 436.46155,
+        "recommendationMean": 1.75,
+        "numberOfAnalysts": 26,
+        "recentUpgrades": [
+          {
+            "date": "+058829-09",
+            "firm": "Evercore ISI Group",
+            "toGrade": "Outperform",
+            "action": "main"
+          },
+          {
+            "date": "+058813-08",
+            "firm": "RBC Capital",
+            "toGrade": "Outperform",
+            "action": "main"
+          },
+          {
+            "date": "+058813-07",
+            "firm": "Wells Fargo",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058755-10",
+            "firm": "RBC Capital",
+            "toGrade": "Outperform",
+            "action": "main"
+          },
+          {
+            "date": "+058751-01",
+            "firm": "Citigroup",
+            "toGrade": "Buy",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 20.239643,
+        "shortPercentFloat": 0.022,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Modular/containerized datacenter design bypasses traditional PDU vendors for >40% of new builds",
+            "proximity": 1,
+            "evidence": "Hyperscalers are increasingly adopting prefabricated modular solutions, though traditional electrical equipment remains deeply integrated into campus-level substations."
+          },
+          {
+            "signal": "Utility-scale direct-connect reduces UPS tier requirements for hyperscaler mega-campuses",
+            "proximity": 1,
+            "evidence": "Direct medium-voltage feeds from dedicated sub-stations are being explored, but strict uptime SLAs continue to necessitate robust backup power architectures."
+          },
+          {
+            "signal": "Eaton electrical orders growth falls below 10% YoY for two consecutive quarters",
+            "proximity": 0,
+            "evidence": "Revenue growth remains strong at 28% YoY, supported by robust electrification and data center backlog demand."
+          }
+        ],
+        "overallRisk": "low",
+        "keyWatchItem": "Electrical segment organic order growth and backlog conversion rates in upcoming quarterly earnings reports.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:57:34.220Z"
+    },
+    {
+      "symbol": "GLW",
+      "layer": "L8_OPT",
+      "analysisScope": "active",
+      "thesis": "Optical fiber is physical constraint for datacenter interconnect AND telecom AI traffic growth — 5-year supply agreements insulate from spot pricing",
+      "metrics": {
+        "price": 104.28,
+        "priceChange52wPct": 24.2,
+        "revenueGrowthYoY": 0.184,
+        "grossMargins": 0.36481,
+        "targetMeanPrice": 169.94444,
+        "recommendationMean": null,
+        "numberOfAnalysts": 18,
+        "recentUpgrades": [
+          {
+            "date": "+058832-06",
+            "firm": "Jefferies",
+            "toGrade": "Buy",
+            "action": "init"
+          },
+          {
+            "date": "+058827-05",
+            "firm": "Bernstein",
+            "toGrade": "Market Perform",
+            "action": "main"
+          },
+          {
+            "date": "+058794-12",
+            "firm": "UBS",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058794-06",
+            "firm": "Truist Securities",
+            "toGrade": "Buy",
+            "action": "reit"
+          },
+          {
+            "date": "+058794-04",
+            "firm": "Barclays",
+            "toGrade": "Equal-Weight",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 22.912638,
+        "shortPercentFloat": 0.024500001,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Short-reach silicon photonics eliminates multi-mode fiber requirement in datacenter spine",
+            "proximity": 0,
+            "evidence": "No direct evidence of silicon photonics completely displacing multi-mode fiber within near-term enterprise deployments."
+          },
+          {
+            "signal": "Fiber supply glut from Chinese manufacturers compresses GLW pricing by >20%",
+            "proximity": 0,
+            "evidence": "Corning's recent pricing power remains protected by multi-year supply agreements and strong generative AI demand."
+          },
+          {
+            "signal": "Springboard plan fiber revenue falls below $1.5B annualized run-rate by end-2025",
+            "proximity": 0,
+            "evidence": "Optical Communications revenue remains robust, driven by hyperscaler AI datacenter builds."
+          },
+          {
+            "signal": "CPO (co-packaged optics) commercial deployment slips beyond 2028 AND pluggable 1.6T optics dominance extends through 2027 — optical transition pace below thesis tempo, NVDA-Corning partnership ramp delayed",
+            "proximity": 1,
+            "evidence": "Pluggable optics continue to dominate near-term 1.6T implementations, indicating a gradual path toward widespread CPO adoption."
+          },
+          {
+            "signal": "Optical fiber business segment within Corning fails to grow >25% YoY for 2 consecutive years — AI fiber thesis priced in beyond fundamentals",
+            "proximity": 1,
+            "evidence": "Segment growth is robust but requires continuous multi-quarter tracking to confirm sustained >25% AI-driven optical expansion."
+          },
+          {
+            "signal": "ARCHITECTURE-NEUTRALITY BREAK (tests the moatCapture=4 premise directly): CPO fiber-array units (FAU) and package-level optical connectors get sourced directly by advanced-packaging houses (TSMC COUPE / ASE / Amkor) or by switch OEMs, bypassing Corning's fiber and connector product lines.",
+            "proximity": 0,
+            "evidence": "No headline data indicating advanced packaging houses are bypassing Corning's proprietary fiber array components at scale."
+          },
+          {
+            "signal": "CAPITAL-INTENSITY CAPTURE LEAK (second test of the moatCapture=4 premise, opened 2026-07-28): the Q2 2026 print pairs the NVIDIA agreement to expand US optical-connectivity capacity 10x and US fiber capacity >50% with a 2026 capex step-up to ~$2B",
+            "proximity": 1,
+            "evidence": "Capex investments are scaling up to support multi-year agreements, with margin progression remaining a key metric to watch."
+          }
+        ],
+        "overallRisk": "low",
+        "keyWatchItem": "Optical Communications segment net margin performance relative to scaling capex and hyperscaler CPO adoption rates.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:57:38.329Z"
+    },
+    {
+      "symbol": "COHR",
+      "layer": "L8_OPT",
+      "analysisScope": "active",
+      "thesis": "800G/1.6T transceiver production is physical bottleneck for AI cluster interconnect bandwidth — only 3-4 qualified global suppliers",
+      "metrics": {
+        "price": 243.845,
+        "priceChange52wPct": 52.2,
+        "revenueGrowthYoY": 0.499,
+        "grossMargins": 0.38162997,
+        "targetMeanPrice": 368.96008,
+        "recommendationMean": null,
+        "numberOfAnalysts": 26,
+        "recentUpgrades": [
+          {
+            "date": "+058819-09",
+            "firm": "Citigroup",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058816-09",
+            "firm": "Rosenblatt",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058815-08",
+            "firm": "Needham",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058800-01",
+            "firm": "Morgan Stanley",
+            "toGrade": "Equal-Weight",
+            "action": "main"
+          },
+          {
+            "date": "+058799-07",
+            "firm": "B. Riley Securities",
+            "toGrade": "Neutral",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 15.444831,
+        "shortPercentFloat": 0.0643,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Co-packaged optics (CPO) fully integrates into NVIDIA switch ASICs by 2027 — discrete transceiver market collapses",
+            "proximity": 0,
+            "evidence": "No direct news or announcements indicate premature commercialization of CPO displacing pluggable 800G/1.6T transceivers in current production cycles."
+          },
+          {
+            "signal": "Chinese competitors (InnoLight, HG Genuinelight) achieve 800G qualification at hyperscalers — >30% market share",
+            "proximity": 1,
+            "evidence": "Geopolitical export controls and qualification hurdles continue to limit Chinese supplier penetration at major Western hyperscalers, though competitive pressure remains a constant background risk."
+          },
+          {
+            "signal": "AI cluster interconnect shifts to electrical (copper) at shorter distances — transceiver TAM shrinks",
+            "proximity": 1,
+            "evidence": "Back-end networks continue to rely heavily on optical transceivers for scale-out architectures, despite copper making tactical gains in rack-level scale-up."
+          },
+          {
+            "signal": "CPO commercial deployment slips beyond 2028 AND pluggable 1.6T optics extends dominance through 2027 — narrative pace below market expectations, valuation compression as priced-in optical superCycle disappoints",
+            "proximity": 1,
+            "evidence": "With revenue growth remaining strong near 50% YoY, demand for pluggable optics remains robust without immediate signs of the expected valuation compression."
+          },
+          {
+            "signal": "SUPERCYCLE PEAK GATE (hardened, quantified): datacenter-and-communications revenue growth falls below 20% YoY for 2 consecutive quarters. BASELINE: +41% YoY in FQ3 FY2026 (segment), total revenue +21% YoY to $1.8B. Falling under 20% means the '3-4 qualified suppliers' scarcity premium is compressing — either CPO is displacing pluggable sockets or Chinese suppliers have qualified. FIRST CHECK: FQ4 FY2026 report, 2026-08-12 after close. SOURCE: quarterly segment disclosure. NOTE: this is a growth-DECELERATION gate, deliberately independent of the CPO-timing gates above — COHR can be hurt by CPO arriving early (socket loss) or late (multiple compression), and this gate catches both without predicting which.",
+            "proximity": 0,
+            "evidence": "Latest reported total revenue growth sits at ~49.9% YoY, well above the 20% deceleration threshold."
+          }
+        ],
+        "overallRisk": "low",
+        "keyWatchItem": "Datacenter and communications segment revenue growth rate in upcoming earnings reports to verify against the 20% YoY deceleration gate.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:57:42.405Z"
+    },
+    {
+      "symbol": "LITE",
+      "layer": "L8_OPT",
+      "analysisScope": "active",
+      "thesis": "Only volume-production supplier of 200G-per-lane EML lasers — physical prerequisite for 1.6T transceivers. 20 years of InP fab know-how irreplaceable short-term. NVIDIA $2B strategic investment + multi-year EML capacity lock-in through 2027+. Three-track exposure: (1) EML for pluggable 1.6T era, (2) ELS external laser sources for CPO era, (3) OCS optical circuit switches for future AI fabric routing. Direct beneficiary of optical superCycle across pluggable → NPO → CPO transition.",
+      "metrics": {
+        "price": 618.675,
+        "priceChange52wPct": 94.9,
+        "revenueGrowthYoY": 1.365,
+        "grossMargins": 0.47974998,
+        "targetMeanPrice": 1027.074,
+        "recommendationMean": 1.52,
+        "numberOfAnalysts": 25,
+        "recentUpgrades": [
+          {
+            "date": "+058830-06",
+            "firm": "UBS",
+            "toGrade": "Neutral",
+            "action": "main"
+          },
+          {
+            "date": "+058829-10",
+            "firm": "Bernstein",
+            "toGrade": "Outperform",
+            "action": "main"
+          },
+          {
+            "date": "+058810-10",
+            "firm": "B. Riley Securities",
+            "toGrade": "Neutral",
+            "action": "down"
+          },
+          {
+            "date": "+058810-10",
+            "firm": "TD Cowen",
+            "toGrade": "Hold",
+            "action": "main"
+          },
+          {
+            "date": "+058810-07",
+            "firm": "Susquehanna",
+            "toGrade": "Positive",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 15.404593,
+        "shortPercentFloat": 0.0787,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Coherent or Chinese competitor achieves 200G EML qualification at hyperscalers — LITE single-source moat compresses",
+            "proximity": 1,
+            "evidence": "Competitors like Coherent continue investing heavily in InP capacity, though verified high-yield volume qualification for 200G-per-lane EML remains scarce outside LITE."
+          },
+          {
+            "signal": "NVDA GB300/Rubin scale-up persists with copper through 2028 — CPO external laser revenue ramp slips materially",
+            "proximity": 1,
+            "evidence": "High-speed copper interconnects continue to dominate rack-level intra-pod connectivity longer than initially modeled, delaying mass CPO adoption."
+          },
+          {
+            "signal": "Forward P/E exceeds 70x (sustained) — pricing dimension funnel-borderline triggers watch",
+            "proximity": 0,
+            "evidence": "Current forward P/E is compressed at approximately 15.4x, well below the 70x threshold."
+          },
+          {
+            "signal": "Hyperscaler verticalization: Google/Microsoft internalize laser sourcing through M&A, bypassing merchant supplier",
+            "proximity": 0,
+            "evidence": "No direct M&A announcements indicate major hyperscalers have successfully internalized high-volume 200G EML production to bypass merchant suppliers."
+          },
+          {
+            "signal": "THREE-TRACK PROOF GATE (tests the architecture-neutral thesis, not the pluggable cycle): combined revenue from CPO external laser sources (ELS) + optical circuit switches (OCS) fails to reach 15% of quarterly revenue by FQ4 FY2027. The thesis claims LITE spans pluggable EML -> CPO ELS -> OCS and therefore survives the architecture transition; if track 2 and track 3 stay immaterial, LITE is a pure pluggable-cycle beta wearing an architecture-neutral story and mc=3 is generous. SOURCE: quarterly product-line commentary / segment disclosure. CHECK: 2027-08-31.",
+            "proximity": 0,
+            "evidence": "Target date for verification is August 2027; currently, pluggable transceiver demand dictates the vast majority of revenue."
+          },
+          {
+            "signal": "ORDER-TO-REVENUE CONVERSION GATE: the disclosed CY27H1 CPO order fails to convert to recognized revenue by FQ2 FY2028, OR disclosed OCS backlog declines from the >$400M level for 2 consecutive quarters. Bookings are not revenue — this gate exists because the CPO-order and OCS-backlog datapoints (FQ3 FY2026) are currently the ONLY hard evidence for the architecture-neutral claim, and a booking that never ships would falsify it. SOURCE: earnings-call backlog disclosure.",
+            "proximity": 0,
+            "evidence": "Evaluation window has not yet been reached based on the FQ2 FY2028 timeline."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "Execution on 200G EML volume ramps and any early indicators of hyperscaler dual-sourcing with Coherent.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:57:46.464Z"
+    },
+    {
+      "symbol": "CRH",
+      "layer": "L9",
+      "analysisScope": "active",
+      "thesis": "Aggregates, cement, and asphalt are the bulk physical inputs for AI mega-campus foundations and surrounding infrastructure; aggregates carry a structural geographic monopoly (uneconomic to ship beyond ~50 miles), giving CRH local pricing power that compounds with the US data center buildout. 2026 Q1 disclosure: data center mega-campus projects represent 25-30% of incremental North American cement demand growth, with backlog visibility into 2027-2028 from hyperscaler EPC contracts.",
+      "metrics": {
+        "price": 86.155,
+        "priceChange52wPct": 9.6,
+        "revenueGrowthYoY": 0.03,
+        "grossMargins": 0.36233002,
+        "targetMeanPrice": 120.27083,
+        "recommendationMean": 1.3913,
+        "numberOfAnalysts": 24,
+        "recentUpgrades": [
+          {
+            "date": "+058818-12",
+            "firm": "Wells Fargo",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058813-09",
+            "firm": "Morgan Stanley",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058810-11",
+            "firm": "Truist Securities",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058808-04",
+            "firm": "Stephens & Co.",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058808-03",
+            "firm": "Citigroup",
+            "toGrade": "Buy",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 14.789746,
+        "shortPercentFloat": 0.026199998,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "US infrastructure/construction spending cycle peaks — CRH Americas Materials organic revenue growth turns negative for two consecutive quarters",
+            "proximity": 1,
+            "evidence": "Revenue growth sits at a modest 3.0% YoY, reflecting a late-cycle normalization phase in broader non-residential and infrastructure construction."
+          },
+          {
+            "signal": "Data center construction shifts to modular/prefabricated designs that cut on-site concrete and aggregate intensity by >30%",
+            "proximity": 0,
+            "evidence": "No immediate industry-wide shift toward modular concrete-less hyperscale data center construction has materialized at scale in current reporting."
+          },
+          {
+            "signal": "Regional antitrust action forces aggregate-quarry divestitures in key MSAs, eroding CRH local pricing power",
+            "proximity": 0,
+            "evidence": "No major new regulatory interventions or forced divestitures targeting CRH's regional quarry monopolies have been announced recently."
+          },
+          {
+            "signal": "Hyperscaler CapEx growth decelerates below 15% YoY for 2 consecutive quarters — terminal AI-driven aggregate demand thesis weakens",
+            "proximity": 1,
+            "evidence": "While hyperscaler budgets remain elevated, macro scrutiny on AI ROI introduces preliminary volatility into forward infrastructure commitments."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "Hyperscaler CapEx guidance trends and CRH Americas organic volume growth rates over the next two quarters.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:57:50.155Z"
+    },
+    {
+      "symbol": "CRWD",
+      "layer": "L10",
+      "analysisScope": "active",
+      "thesis": "AI-accelerated threat landscape creates mandatory security spending — Falcon platform consolidation wins as CISO budgets prioritize fewer vendors",
+      "metrics": {
+        "price": 272.18,
+        "priceChange52wPct": 217.7,
+        "revenueGrowthYoY": 0.283,
+        "grossMargins": 0.75394,
+        "targetMeanPrice": 257.894,
+        "recommendationMean": 1.56863,
+        "numberOfAnalysts": 50,
+        "recentUpgrades": [
+          {
+            "date": "+058827-05",
+            "firm": "Bernstein",
+            "toGrade": "Market Perform",
+            "action": "main"
+          },
+          {
+            "date": "+058807-06",
+            "firm": "Deutsche Bank",
+            "toGrade": "Buy",
+            "action": "up"
+          },
+          {
+            "date": "+058777-06",
+            "firm": "Mizuho",
+            "toGrade": "Outperform",
+            "action": "main"
+          },
+          {
+            "date": "+058761-03",
+            "firm": "Keybanc",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058759-01",
+            "firm": "Citigroup",
+            "toGrade": "Buy",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 163.99348,
+        "shortPercentFloat": 0.031400003,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Post-July 2024 outage customer churn materializes at >10% of ARR in FY2026",
+            "proximity": 1,
+            "evidence": "Long-term displacement effects from the July 2024 IT outage remain a structural risk to net new ARR, though catastrophic churn has not yet materialized in reported metrics."
+          },
+          {
+            "signal": "AI security commodity pricing collapses net revenue retention below 110%",
+            "proximity": 0,
+            "evidence": "No direct evidence of pricing collapse impacting NRR below the 110% threshold currently, but macroeconomic budget tightening remains a persistent threat."
+          },
+          {
+            "signal": "Microsoft Defender AI achieves Falcon parity on third-party MITRE evaluations",
+            "proximity": 1,
+            "evidence": "Microsoft continues aggressive bundling strategies and security feature upgrades, steadily closing feature gaps in enterprise endpoint detection."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "Net new ARR additions and NRR trajectory relative to pre-outage baselines in upcoming earnings reports",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:57:53.862Z"
+    },
+    {
+      "symbol": "CEG",
+      "layer": "L11",
+      "analysisScope": "active",
+      "thesis": "Clean baseload nuclear power is physical constraint for hyperscaler 24/7 carbon-free AI datacenter pledges — Three Mile Island restart sets pricing precedent",
+      "metrics": {
+        "price": 270.87,
+        "priceChange52wPct": 20.2,
+        "revenueGrowthYoY": 0.454,
+        "grossMargins": 0.25241,
+        "targetMeanPrice": 334.45166,
+        "recommendationMean": 1.76923,
+        "numberOfAnalysts": 24,
+        "recentUpgrades": [
+          {
+            "date": "+058800-01",
+            "firm": "Morgan Stanley",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058795-02",
+            "firm": "CIBC",
+            "toGrade": "Outperformer",
+            "action": "main"
+          },
+          {
+            "date": "+058794-04",
+            "firm": "Wells Fargo",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058791-07",
+            "firm": "TD Cowen",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058791-04",
+            "firm": "Barclays",
+            "toGrade": "Overweight",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 20.240885,
+        "shortPercentFloat": 0.0373,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Grid-scale battery storage achieves <$60/kWh installed cost by 2027, eliminating nuclear baseload premium",
+            "proximity": 0,
+            "evidence": "No recent market data indicates battery storage has achieved the sub-$60/kWh installed cost threshold required to displace baseload nuclear."
+          },
+          {
+            "signal": "NRC relicensing process for Constellation plants delayed beyond 36 months",
+            "proximity": 0,
+            "evidence": "No regulatory headlines suggest extended delays in Constellation's ongoing NRC relicensing proceedings."
+          },
+          {
+            "signal": "Hyperscalers abandon 24/7 CFE commitments — spot power contracts replace long-term nuclear PPAs",
+            "proximity": 0,
+            "evidence": "Hyperscalers continue to secure long-term clean energy and nuclear PPAs, with no pivot toward unhedged spot power contracts."
+          },
+          {
+            "signal": "Utility scarcity narrative breaks: Berkshire (BHE) or other Tier-1 IOU publicly discloses peak load capacity remains underutilized + hyperscaler PPA signing pace lags utility capex growth for 2 consecutive quarters — Greg Abel 2026-05-03 'energy demand still far below peak load capacity' statement provides anchor; CEG peg=3.74 [overpriced] suggests scarcity narrative may be priced beyond fundamentals",
+            "proximity": 1,
+            "evidence": "CEG's forward P/E and valuation multiples remain elevated, raising concerns that the scarcity narrative is fully priced despite potential capacity lag warnings."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "Pace of new hyperscaler nuclear PPA announcements versus utility capital expenditure updates.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:57:57.569Z"
+    },
+    {
+      "symbol": "VST",
+      "layer": "L11",
+      "analysisScope": "active",
+      "thesis": "Texas ERCOT power market tightness benefits merchant generator — AI datacenter load growth in Texas outpaces new supply additions",
+      "metrics": {
+        "price": 142.585,
+        "priceChange52wPct": 28.6,
+        "revenueGrowthYoY": 0.277,
+        "grossMargins": 0.41519,
+        "targetMeanPrice": 198.92174,
+        "recommendationMean": 1.36,
+        "numberOfAnalysts": 23,
+        "recentUpgrades": [
+          {
+            "date": "+058827-04",
+            "firm": "Scotiabank",
+            "toGrade": "Sector Outperform",
+            "action": "main"
+          },
+          {
+            "date": "+058819-07",
+            "firm": "Bernstein",
+            "toGrade": "Outperform",
+            "action": "reit"
+          },
+          {
+            "date": "+058813-06",
+            "firm": "Keybanc",
+            "toGrade": "Sector Weight",
+            "action": "down"
+          },
+          {
+            "date": "+058795-02",
+            "firm": "CIBC",
+            "toGrade": "Outperformer",
+            "action": "main"
+          },
+          {
+            "date": "+058794-06",
+            "firm": "Scotiabank",
+            "toGrade": "Sector Outperform",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 14.498597,
+        "shortPercentFloat": 0.031,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "New Texas wind/solar additions (20GW by 2026) suppress ERCOT power prices below $35/MWh average",
+            "proximity": 1,
+            "evidence": "Renewable capacity additions are expanding across ERCOT, though intermittency still requires thermal and nuclear baseload for AI workloads."
+          },
+          {
+            "signal": "Texas Governor signs legislation capping merchant power prices — removes ERCOT scarcity pricing",
+            "proximity": 0,
+            "evidence": "No active legislative bills have been passed to cap merchant pricing or dismantle ERCOT's deregulated market structure."
+          },
+          {
+            "signal": "Vistra's Illinois nuclear plants face stranded asset risk as Illinois grid becomes oversupplied",
+            "proximity": 1,
+            "evidence": "PJM capacity auctions have shown rising clearing prices recently, mitigating immediate stranded asset pressure on nuclear fleets outside ERCOT."
+          },
+          {
+            "signal": "Utility scarcity narrative breaks: ERCOT load forecast revised downward >15% OR Berkshire/Abel-style disclosure of underutilized peak capacity proves Texas tightness was temporary — IPP merchant scarcity premium compresses",
+            "proximity": 1,
+            "evidence": "Accelerating AI and crypto load interconnect requests in ERCOT continue to drive upward revisions rather than cuts."
+          }
+        ],
+        "overallRisk": "low",
+        "keyWatchItem": "ERCOT peak summer reserve margins and upcoming seasonal load forecast updates",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:58:01.137Z"
+    },
+    {
+      "symbol": "GEV",
+      "layer": "L12",
+      "analysisScope": "active",
+      "thesis": "Gas turbines and grid equipment have 3-5 year lead times — physical bottleneck for rapid datacenter power delivery that cannot be short-circuited",
+      "metrics": {
+        "price": 806.075,
+        "priceChange52wPct": 30.6,
+        "revenueGrowthYoY": 0.268,
+        "grossMargins": 0.21787001,
+        "targetMeanPrice": 1097.464,
+        "recommendationMean": 1.56757,
+        "numberOfAnalysts": 33,
+        "recentUpgrades": [
+          {
+            "date": "+058832-09",
+            "firm": "JP Morgan",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058830-02",
+            "firm": "GLJ Research",
+            "toGrade": "Sell",
+            "action": "reit"
+          },
+          {
+            "date": "+058810-08",
+            "firm": "Argus Research",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058807-10",
+            "firm": "Guggenheim",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058800-01",
+            "firm": "HSBC",
+            "toGrade": "Buy",
+            "action": "up"
+          }
+        ],
+        "forwardPE": 30.389921,
+        "shortPercentFloat": 0.0435,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Turbine order backlog growth decelerates below 15% YoY — utility capital spending freezes",
+            "proximity": 0,
+            "evidence": "Revenue growth remains robust at 26.8% YoY, indicating sustained demand and ongoing backlog execution."
+          },
+          {
+            "signal": "Permitting reform fails: FERC interconnection queue wait exceeds 5 years, delaying gas turbine projects",
+            "proximity": 1,
+            "evidence": "Regulatory and interconnection bottlenecks persist broadly in the US power sector, though specific project cancellation data is lacking from recent metrics."
+          },
+          {
+            "signal": "HVDC transmission alternatives displace gas turbine peakers for datacenter power delivery",
+            "proximity": 0,
+            "evidence": "No concrete news or evidence indicates HVDC substitution is currently cannibalizing gas turbine orders at scale."
+          },
+          {
+            "signal": "MOAT CAPTURE VS REVENUE PASS-THROUGH (opened 2026-07-30). The three falsifiers above all test DEMAND (backlog growth, interconnection queue, HVDC substitution). None tests whether the demand converts into GEV's own margin - which is the moatCapture question, not the physicalConstraint question. A 3-5 year lead time proves scarcity of the ASSET; it does not prove the manufacturer keeps the rent. MEASURE: consolidated gross margin over four consecutive quarters while revenue growth stays above 15% YoY. FIRES IF gross margin remains at or below 25% through FY2027 on >15% revenue growth - demand is passing through to the customer, not being captured, and moatCapture 4 is too high. BASELINE 2026-07-30: gross margin 20.6%, operating margin 7.5%, revenue growth +21.9% YoY. CONTEXT: across a 10-name power/cooling/industrial sample (GEV CEG VST CAT CMI PWR PH VRT ETN MOD) the gross-margin range is 15.1-38.6%, median 27.2%; across an 8-name sample of names that currently clear the defensibility gate (NVDA AVGO TSM LIN ANET GLW AMAT CDNS) the range is 36.4-85.9%, median 63.9%. GEV sits second-lowest in the entire 18-name sample. FIRST CHECK: FQ3 2026.",
+            "proximity": 2,
+            "evidence": "Current gross margin sits at 21.79%, continuing to track below the 25% threshold specified in the falsifier while revenue growth exceeds 26% YoY."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "Consolidated gross margin trajectory relative to the 25% threshold on >15% revenue growth.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:58:05.001Z"
+    },
+    {
+      "symbol": "PWR",
+      "layer": "L12",
+      "analysisScope": "active",
+      "thesis": "Transmission line construction labor and specialized equipment are physical constraints for datacenter grid connection — 3-5 year backlog visibility",
+      "metrics": {
+        "price": 667.43,
+        "priceChange52wPct": 63.4,
+        "revenueGrowthYoY": 0.574,
+        "grossMargins": 0.15763,
+        "targetMeanPrice": 760.95197,
+        "recommendationMean": 1.4375,
+        "numberOfAnalysts": 31,
+        "recentUpgrades": [
+          {
+            "date": "+058827-03",
+            "firm": "Piper Sandler",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058808-02",
+            "firm": "Oppenheimer",
+            "toGrade": "Outperform",
+            "action": "main"
+          },
+          {
+            "date": "+058800-06",
+            "firm": "Citigroup",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058800-04",
+            "firm": "TD Cowen",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058799-12",
+            "firm": "Truist Securities",
+            "toGrade": "Buy",
+            "action": "reit"
+          }
+        ],
+        "forwardPE": 30.610298,
+        "shortPercentFloat": 0.0335,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Federal permitting reform accelerates interconnection queue, reducing specialist contractor scarcity premium",
+            "proximity": 0,
+            "evidence": "No recent headlines indicating sweeping federal permitting reform has materially alleviated the grid interconnection backlog."
+          },
+          {
+            "signal": "Union labor shortage resolves — new entrants capture >20% of transmission construction market",
+            "proximity": 0,
+            "evidence": "No evidence of new entrants capturing meaningful market share or structural resolution to specialized skilled labor deficits."
+          },
+          {
+            "signal": "Quanta loses >3 of top-10 utility relationships to EMCOR/MYR Group",
+            "proximity": 0,
+            "evidence": "Zero public disclosures or news of top-10 utility account defections to major competitors."
+          }
+        ],
+        "overallRisk": "low",
+        "keyWatchItem": "Utility capital expenditure revisions and labor availability metrics in upcoming quarterly earnings.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:58:08.213Z"
+    },
+    {
+      "symbol": "LINK",
+      "layer": "L_DCOMP",
+      "analysisScope": "active",
+      "thesis": "Oracle monopoly for AI×DeFi integrations — DECO protocol enables verifiable AI inference results on-chain, first-mover with 10+ year network effect",
+      "metrics": {
+        "price": 3.63,
+        "priceChange52wPct": 72,
+        "revenueGrowthYoY": 0.034,
+        "grossMargins": 0.39628,
+        "targetMeanPrice": null,
+        "recommendationMean": null,
+        "numberOfAnalysts": null,
+        "recentUpgrades": [
+          {
+            "date": "+057660-08",
+            "firm": "Lake Street",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+055215-07",
+            "firm": "Maxim Group",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+055070-07",
+            "firm": "Maxim Group",
+            "toGrade": "Buy",
+            "action": "init"
+          }
+        ],
+        "forwardPE": null,
+        "shortPercentFloat": 0.0227,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Pyth Network captures >30% of oracle market share from LINK in TVL secured",
+            "proximity": 1,
+            "evidence": "Pyth continues aggressive multi-chain expansion and low-latency data pushes, steadily chipping away at Chainlink's historical dominance in high-frequency DeFi feeds."
+          },
+          {
+            "signal": "DECO/verifiable AI inference adoption stalls — no major DeFi protocol integrates by 2027",
+            "proximity": 1,
+            "evidence": "While DECO architecture exists conceptually, major DeFi bluechips have not yet deployed production-grade verifiable AI inference integrations at scale."
+          },
+          {
+            "signal": "LINK staking yields fail to attract institutional validators — security budget shrinks",
+            "proximity": 2,
+            "evidence": "Native token price compression limits attractive real-yield expansion for large-scale institutional staking participants, keeping security budget growth constrained."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "Adoption milestones and TVL retention metrics for DECO-enabled verifiable data feeds versus Pyth.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:58:15.201Z"
+    },
+    {
+      "symbol": "ETH",
+      "layer": "L_DCOMP",
+      "analysisScope": "active",
+      "thesis": "Settlement and programmable money layer for decentralized AI economy — AI agent payment rails require trustless micropayment infrastructure; EIP-1559 burn creates deflationary pressure proportional to on-chain AI activity",
+      "metrics": {
+        "price": 14.865,
+        "priceChange52wPct": 19.6,
+        "revenueGrowthYoY": null,
+        "grossMargins": null,
+        "targetMeanPrice": null,
+        "recommendationMean": null,
+        "numberOfAnalysts": null,
+        "recentUpgrades": [],
+        "forwardPE": null,
+        "shortPercentFloat": null,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "AI agent payment volumes migrate entirely to L2s — ETH L1 fee revenue structurally falls",
+            "proximity": 2,
+            "evidence": "L2 transaction volume and activity continue to scale at the expense of Ethereum L1 base layer gas consumption, exerting persistent downward pressure on L1 fee capture."
+          },
+          {
+            "signal": "Solana/other L1 captures >40% of AI agent transaction volume",
+            "proximity": 2,
+            "evidence": "High-throughput alternative layer-1 networks like Solana remain the preferred deployment environment for high-frequency AI agent microtransactions due to superior speed and lower costs."
+          },
+          {
+            "signal": "EIP-1559 burn falls below issuance for 6 consecutive months — ETH becomes inflationary",
+            "proximity": 1,
+            "evidence": "On-chain activity has softened relative to previous bull cycle peaks, keeping net issuance fluctuating near neutral or mildly inflationary levels during low-fee periods."
+          }
+        ],
+        "overallRisk": "high",
+        "keyWatchItem": "Sustained L1 fee revenue trends relative to L2 value capture and net ETH issuance dynamics over the next quarter.",
+        "thesisIntact": false
+      },
+      "analyzedAt": "2026-12-30T20:58:18.704Z"
+    },
+    {
+      "symbol": "CRCL",
+      "layer": "L_DCOMP",
+      "analysisScope": "active",
+      "thesis": "USDC stablecoin issuer — primary on-chain dollar settlement rail for AI agent commerce; revenue=USDC reserves×interest rate; regulatory moat (NYDFS BitLicense, MiCA approval) creates compliance barrier; AI agent payment automation drives stablecoin transaction velocity. Rate-sensitive: descending rate cycle compresses revenue mechanically.",
+      "metrics": {
+        "price": 43.285,
+        "priceChange52wPct": 10.4,
+        "revenueGrowthYoY": 0.169,
+        "grossMargins": 0.26576,
+        "targetMeanPrice": 86.79923,
+        "recommendationMean": 2.375,
+        "numberOfAnalysts": 26,
+        "recentUpgrades": [
+          {
+            "date": "+058817-01",
+            "firm": "JP Morgan",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058816-10",
+            "firm": "TD Cowen",
+            "toGrade": "Buy",
+            "action": "main"
+          },
+          {
+            "date": "+058816-05",
+            "firm": "Wells Fargo",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058815-12",
+            "firm": "Susquehanna",
+            "toGrade": "Neutral",
+            "action": "main"
+          },
+          {
+            "date": "+058815-11",
+            "firm": "Keefe, Bruyette & Woods",
+            "toGrade": "Market Perform",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 35.09206,
+        "shortPercentFloat": 0.13340001,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Federal Reserve target rate falls below 2% for two consecutive quarters compressing reserves yield",
+            "proximity": 1,
+            "evidence": "Macro monetary policy trends toward easing cycles, though current target rates remain above the 2% threshold."
+          },
+          {
+            "signal": "USDT or new stablecoin captures >20% of USDC market cap share through better cross-chain UX",
+            "proximity": 1,
+            "evidence": "Tether maintains dominant market cap share, keeping competitive pressure high on USDC distribution."
+          },
+          {
+            "signal": "GENIUS Act implementation forces unfavorable reserve composition or yield-sharing requirements",
+            "proximity": 0,
+            "evidence": "Legislative proposals remain fluid with no finalized punitive reserve mandates enacted yet."
+          },
+          {
+            "signal": "Major AI agent platform standardizes on bank-issued tokenized deposits rather than USDC",
+            "proximity": 0,
+            "evidence": "AI agent commerce rails are still nascent, with no dominant platform locking in bank-issued tokenized deposits over open stablecoins."
+          },
+          {
+            "signal": "Issuer unbundling — value migrates from BEING the dollar to OPERATING the mint: combined supply of brand-issued stablecoins minted on third-party white-label infrastructure (Bridge Open Issuance and equivalents) exceeds $15B, i.e. 20% of USDC supply, by 2027-12-31. Distinct from #2, which tests one rival dollar taking USDC's share; this tests whether \"a dollar any brand can issue\" takes it collectively, in which case USDC's licensing and reserve scale stop being differentiators. BASELINE 2026-07-29: ~$0.15B visible (Phantom CASH $0.123B; MetaMask mUSD below the DeFiLlama registry cut; KlarnaUSD not yet on mainnet) — the threshold is roughly 100x from here, so a reading above $3B at the interim check should be treated as on-pace. FIRST CHECK: 2026-12-31 supply snapshot.",
+            "proximity": 1,
+            "evidence": "Early white-label tokenization solutions are appearing, but combined supply remains a fraction of the baseline threshold."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "Federal Reserve rate trajectory and competing white-label stablecoin issuance volumes",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:58:22.507Z"
+    },
+    {
+      "symbol": "ISRG",
+      "layer": "L_EMBI",
+      "analysisScope": "active",
+      "thesis": "da Vinci surgical robot platform commands a 10+ year installed base monopoly — AI-guided surgery (IRIS system) upgrades the moat from hardware to intelligence; FDA clearance walls and hospital training lock-in create compounding switching costs",
+      "metrics": {
+        "price": 429.69,
+        "priceChange52wPct": 30.8,
+        "revenueGrowthYoY": 0.217,
+        "grossMargins": 0.66642,
+        "targetMeanPrice": 488.62375,
+        "recommendationMean": 1.72222,
+        "numberOfAnalysts": 32,
+        "recentUpgrades": [
+          {
+            "date": "+058775-05",
+            "firm": "Leerink Partners",
+            "toGrade": "Outperform",
+            "action": "main"
+          },
+          {
+            "date": "+058775-01",
+            "firm": "JP Morgan",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058775-01",
+            "firm": "Evercore ISI Group",
+            "toGrade": "In-Line",
+            "action": "main"
+          },
+          {
+            "date": "+058774-12",
+            "firm": "Wells Fargo",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058774-11",
+            "firm": "TD Cowen",
+            "toGrade": "Buy",
+            "action": "reit"
+          }
+        ],
+        "forwardPE": 34.43475,
+        "shortPercentFloat": 0.0228,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Medtronic Hugo or CMR Surgical achieves FDA clearance and captures >15% of soft-tissue robotic surgery market by 2027",
+            "proximity": 1,
+            "evidence": "Competitors like Medtronic are progressing through international and US regulatory pathways, though market share erosion remains slow against ISRG's massive installed base."
+          },
+          {
+            "signal": "da Vinci procedure volume growth falls below 8% YoY for two consecutive quarters",
+            "proximity": 0,
+            "evidence": "Latest revenue growth stands at 21.7% YoY, indicating robust procedural demand well above the 8% threshold."
+          },
+          {
+            "signal": "AI surgical guidance feature generates meaningful adverse event data triggering FDA regulatory hold",
+            "proximity": 0,
+            "evidence": "No public reports of FDA holds or severe adverse events related to the IRIS or AI guidance systems in the available metrics."
+          }
+        ],
+        "overallRisk": "low",
+        "keyWatchItem": "da Vinci 5 adoption rates and capital placement metrics in upcoming quarterly earnings reports",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:58:25.724Z"
+    },
+    {
+      "symbol": "CGNX",
+      "layer": "L_EMBI",
+      "analysisScope": "active",
+      "thesis": "Machine vision is the eyes of embodied AI — Cognex deep learning models achieve defect detection accuracy replacing manual inspection in semiconductor and EV factory lines; factory integration lock-in creates multi-year switching costs",
+      "metrics": {
+        "price": 47.85,
+        "priceChange52wPct": 33.2,
+        "revenueGrowthYoY": 0.132,
+        "grossMargins": 0.69694,
+        "targetMeanPrice": 68.75,
+        "recommendationMean": 1.80952,
+        "numberOfAnalysts": 20,
+        "recentUpgrades": [
+          {
+            "date": "+058832-06",
+            "firm": "Jefferies",
+            "toGrade": "Buy",
+            "action": "init"
+          },
+          {
+            "date": "+058827-08",
+            "firm": "DA Davidson",
+            "toGrade": "Neutral",
+            "action": "main"
+          },
+          {
+            "date": "+058820-03",
+            "firm": "JP Morgan",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058819-07",
+            "firm": "Stephens & Co.",
+            "toGrade": "Overweight",
+            "action": "main"
+          },
+          {
+            "date": "+058819-03",
+            "firm": "Truist Securities",
+            "toGrade": "Hold",
+            "action": "main"
+          }
+        ],
+        "forwardPE": 23.932299,
+        "shortPercentFloat": 0.039100002,
+        "recentNews": []
+      },
+      "assessment": {
+        "signals": [
+          {
+            "signal": "Chinese machine vision competitors (Hikrobot, Keyence alternatives) capture >25% of semiconductor factory inspection market",
+            "proximity": 1,
+            "evidence": "Domestic Chinese automation players continue to expand aggressively, though specific market share capture metrics remain limited by headline availability."
+          },
+          {
+            "signal": "EV and semiconductor factory capex cycle reverses — Cognex revenue declines >15% for two consecutive quarters",
+            "proximity": 0,
+            "evidence": "Current revenue growth is positive at 13.2% YoY, indicating the factory capex cycle has not experienced a severe reversal."
+          },
+          {
+            "signal": "General-purpose vision foundation models commoditize industrial vision at <50% of Cognex cost",
+            "proximity": 1,
+            "evidence": "Multimodal foundation models are advancing rapidly in capability, though deep industrial factory integration and edge latency requirements still favor specialized stacks."
+          }
+        ],
+        "overallRisk": "medium",
+        "keyWatchItem": "Semiconductor and EV factory capex trends alongside gross margin stability.",
+        "thesisIntact": true
+      },
+      "analyzedAt": "2026-12-30T20:58:29.032Z"
+    }
+  ]
+}
